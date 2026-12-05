@@ -1,4 +1,4 @@
-# 🌊 Chatbot Informasi Wisata Bahari Kepulauan Riau
+# Chatbot Informasi Wisata Bahari Kepulauan Riau
 
 **Kelompok 8 — Kecerdasan Buatan — Teknik Informatika FTTK UMRAH — TA 2026/2027**
 
@@ -10,107 +10,140 @@ tiga tahap pencocokan: **keyword/pattern matching**, **fuzzy string matching
 > **Judul proyek:** Chatbot Informasi Wisata Bahari Kepulauan Riau Berbasis
 > Rule-Based NLP dan Intent Recognition
 
----
+Proyek ini punya dua antarmuka:
 
-## ✨ Fitur Utama
+- **Aplikasi web React** (`src/`) untuk penggunaan publik dan deploy Vercel.
+- **Aplikasi Streamlit** (`app.py`) untuk demonstrasi lokal dan keperluan laporan.
 
-- Antarmuka chat web modern dengan **Streamlit**.
-- Preprocessing Bahasa Indonesia: case folding, pembersihan, normalisasi slang,
-  tokenisasi, stopword removal, dan stemming **Sastrawi**.
-- **14 intent** dengan lebih dari 10 pola per intent (baku, santai, slang, sinonim).
-- **6 destinasi** wisata bahari dengan 12 field informasi lengkap.
-- Deteksi nama destinasi, termasuk toleransi salah ketik ringan
-  (mis. `penyengt`, `trikoraa`, `lgoi`).
-- Konteks percakapan: pertanyaan lanjutan seperti *"cara ke sana?"* atau
-  *"jam bukanya?"* memakai destinasi terakhir.
-- Evaluasi otomatis 3 konfigurasi pipeline dengan akurasi, precision, recall,
-  F1-score, confusion matrix, dan analisis kesalahan.
-- Contoh pertanyaan yang bisa diklik langsung di sidebar.
+Keduanya memakai **kode Python yang sama** (`chatbot.py` dan `preprocessing.py`).
+Frontend React tidak mengimplementasikan ulang NLP: ia hanya mengirim pesan ke
+`POST /api/chat` dan menampilkan jawaban, intent, metode, skor, serta jejak proses
+yang dihitung oleh Python.
 
 ---
 
-## 🧰 Tech Stack
+## Fitur Utama
+
+- Antarmuka web responsif (mobile-first) dengan identitas visual Kepulauan Riau.
+- Chat dengan konteks percakapan: pertanyaan lanjutan seperti *"cara ke sana?"*
+  atau *"jam bukanya?"* memakai destinasi terakhir yang disebut.
+- Panel **jejak proses NLP**: normalisasi, tokenisasi, stopword removal, stemming,
+  deteksi destinasi, lalu pencocokan intent beserta metode dan skornya.
+- Kartu **11 destinasi** dengan filter wilayah, dibaca langsung dari `data/`.
+- Bagian evaluasi yang menampilkan angka dari `hasil_evaluasi/` yang diregenerasi.
+- Contoh pertanyaan yang bisa diklik, indikator konteks destinasi, tombol reset,
+  status loading/error dengan tombol coba lagi, `aria-live`, dan salin jawaban.
+- Data dan model tidak diubah oleh frontend. Tidak ada log percakapan pengguna.
+
+---
+
+## Tech Stack
 
 | Komponen | Pustaka / Teknologi |
 |---|---|
-| Bahasa | Python 3.10+ |
-| Antarmuka | Streamlit |
-| NLP Bahasa Indonesia | Sastrawi |
+| Frontend | React 19, Vite 8, Tailwind CSS 3 |
+| Markdown jawaban | react-markdown (tanpa HTML mentah) |
+| Font | Fraunces Variable, Plus Jakarta Sans Variable (Fontsource) |
+| Bahasa NLP | Python 3.12 di Vercel, 3.11+ untuk lokal |
+| Preprocessing Bahasa Indonesia | Sastrawi |
 | Fuzzy matching | rapidfuzz |
 | TF-IDF & cosine similarity | scikit-learn |
+| Antarmuka Streamlit | Streamlit |
 | Analisis data | pandas |
-| Visualisasi | matplotlib, seaborn |
+| Visualisasi evaluasi | matplotlib, seaborn |
 
 ---
 
-## 📁 Struktur Folder
+## Struktur Folder
 
-```
+```text
 .
-├── app.py                     # Antarmuka chat Streamlit
+├── app.py                     # Antarmuka chat Streamlit (lokal)
 ├── chatbot.py                 # Class Chatbot: intent matching + respons
 ├── preprocessing.py           # Pipeline NLP, kamus slang, alias destinasi
 ├── evaluasi.py                # Evaluasi 3 konfigurasi + confusion matrix
-├── requirements.txt
-├── README.md
-├── LAPORAN_BAB4_7_HASIL_SIMULASI.md
-├── .streamlit/
-│   └── config.toml            # Tema terang + konfigurasi server
+├── api/
+│   └── index.py               # Vercel Function: /api/chat, /api/meta, /api/health
+├── scripts/
+│   ├── dev_api.py             # Server API lokal (port 5328) untuk Vite
+│   └── export_data.py         # Ekspor data JSON + artefak evaluasi ke frontend
+├── src/                       # Aplikasi React
+│   ├── components/            # Chat, proses NLP, destinasi, evaluasi, tentang
+│   ├── data/                  # Salinan JSON hasil ekspor (jangan diedit manual)
+│   ├── lib/                   # Klien API, hook chat, format, hook useInView
+│   ├── pages/                 # Halaman 404
+│   ├── App.jsx
+│   └── main.jsx
+├── public/
+│   ├── evaluasi/              # Artefak evaluasi untuk diunduh
+│   └── foto/                  # Slot foto tim/destinasi (lihat README di dalam)
+├── tests/
+│   ├── test_parity.py         # Paritas API vs pipeline penuh (103 kalimat)
+│   └── test_percakapan.py     # Konteks, pending_intent, typo, luar domain
 ├── data/
-│   ├── intents.json           # 14 intent + patterns + responses
-│   ├── destinations.json      # 6 destinasi, 12 field
-│   └── test_set.csv           # 84 kalimat uji berlabel
-└── hasil_evaluasi/
-    ├── metrics.txt
-    ├── confusion_matrix_keyword.png
-    ├── confusion_matrix_fuzzy.png
-    ├── confusion_matrix_full.png
-    ├── perbandingan_konfigurasi.csv
-    ├── kesalahan_analisis.csv
-    ├── detail_prediksi.csv
-    └── screenshot_chat_ui.jpeg
+│   ├── intents.json           # 14 intent, 270 pola, respons
+│   ├── destinations.json      # 11 destinasi, 12 field
+│   └── test_set.csv           # 103 kalimat uji berlabel
+├── hasil_evaluasi/            # Artefak evaluasi hasil evaluasi.py
+├── requirements.txt           # Dependensi runtime Vercel
+├── requirements-dev.txt       # Streamlit, pandas, matplotlib, seaborn, pytest
+├── vercel.json
+└── .python-version            # 3.12
 ```
 
 ---
 
-## 🚀 Cara Install
+## Menjalankan Aplikasi Web (React)
 
-Disarankan memakai virtual environment.
-
-### Windows (PowerShell)
-
-```powershell
-python -m venv .venv
-.\.venv\Scripts\Activate.ps1
-pip install --upgrade pip
-pip install -r requirements.txt
-```
-
-### macOS / Linux
+Prasyarat: **Node.js 20+** dan **Python 3.11+**.
 
 ```bash
-python3 -m venv .venv
-source .venv/bin/activate
-pip install --upgrade pip
-pip install -r requirements.txt
+npm install
+pip install -r requirements-dev.txt
 ```
 
-Jika PowerShell menolak aktivasi venv, jalankan:
+Jalankan API lokal dan Vite di dua terminal:
 
-```powershell
-Set-ExecutionPolicy -Scope CurrentUser RemoteSigned
+```bash
+# Terminal 1 — API Python di http://127.0.0.1:5328
+npm run dev:api
+
+# Terminal 2 — Vite di http://localhost:5173
+npm run dev
 ```
+
+Vite mem-proxy `/api` ke `http://127.0.0.1:5328`, jadi frontend dan Python
+berjalan seperti di Vercel. Untuk build produksi lokal:
+
+```bash
+npm run build
+npm run preview     # http://127.0.0.1:4173 (tanpa API; gunakan dev untuk chat)
+```
+
+> Catatan: `npm run preview` hanya menyajikan aset statis. Chat memerlukan API,
+> jadi gunakan `npm run dev` + `npm run dev:api` saat menguji percakapan.
+
+### Kontrak API
+
+| Metode | Path | Keterangan |
+|---|---|---|
+| `POST` | `/api/chat` | Body `{ "message": "...", "context": {...} }`; maksimal 500 karakter. |
+| `GET` | `/api/meta` | Daftar destinasi, intent, ambang, dan metadata tampilan. |
+| `GET` | `/api/health` | Status kesiapan model dan jumlah data. |
+
+Respons `/api/chat` memuat `answer`, `intent`, `method`, `score`, `context`, dan
+`trace` (langkah preprocessing + hasil `preprocess()` sebagai langkah terakhir).
 
 ---
 
-## ▶️ Cara Menjalankan Aplikasi
+## Menjalankan Aplikasi Streamlit
 
 ```bash
+pip install -r requirements-dev.txt
 streamlit run app.py
 ```
 
-Browser akan terbuka otomatis di `http://localhost:8501`. Jika port dipakai,
-Streamlit menawarkan port lain atau gunakan:
+Browser terbuka di `http://localhost:8501`. Jika port dipakai:
 
 ```bash
 streamlit run app.py --server.port 8502
@@ -127,33 +160,29 @@ Contoh pertanyaan:
 
 ---
 
-## 🧪 Cara Menjalankan Evaluasi
+## Evaluasi
 
 ```bash
 python evaluasi.py
 ```
 
-Perintah tersebut akan:
-
-1. Menjalankan chatbot pada seluruh kalimat di `data/test_set.csv`.
-2. Menguji tiga konfigurasi:
-   - **(a) keyword only** — hanya rule-based pattern matching.
-   - **(b) keyword + fuzzy** — ditambah rapidfuzz `token_set_ratio` ≥ 78.
-   - **(c) keyword + fuzzy + TF-IDF** — pipeline penuh, cosine similarity ≥ 0.25.
-3. Menulis hasil ke folder `hasil_evaluasi/`.
+Perintah tersebut menjalankan chatbot pada seluruh 103 kalimat di
+`data/test_set.csv`, menguji tiga konfigurasi, lalu menulis hasil ke
+`hasil_evaluasi/`.
 
 ### Hasil evaluasi terakhir
 
 | Konfigurasi | Akurasi | Benar / Total |
 |---|---:|---:|
-| (a) Keyword only | **90,48%** | 76 / 84 |
-| (b) Keyword + Fuzzy | **95,24%** | 80 / 84 |
-| (c) Keyword + Fuzzy + TF-IDF | **97,62%** | 82 / 84 |
+| (a) Keyword only | **85,44%** | 88 / 103 |
+| (b) Keyword + Fuzzy | **90,29%** | 93 / 103 |
+| (c) Keyword + Fuzzy + TF-IDF | **92,23%** | 95 / 103 |
 
-Kontribusi fuzzy terhadap keyword adalah **+4,76 poin persentase**, sedangkan
-TF-IDF menambah **+2,38 poin persentase** pada data uji ini. Analisis lengkap,
-tabel per intent, dan contoh kesalahan ada di
-`LAPORAN_BAB4_7_HASIL_SIMULASI.md` serta `hasil_evaluasi/metrics.txt`.
+Kontribusi fuzzy terhadap keyword adalah **+4,85 poin persentase**, sedangkan
+TF-IDF menambah **+1,94 poin persentase** pada data uji ini. Pipeline penuh
+menyisakan **8 kesalahan** dari 103 kalimat. Analisis lengkap, tabel per intent,
+dan contoh kesalahan ada di `LAPORAN_BAB4_7_HASIL_SIMULASI.md` serta
+`hasil_evaluasi/metrics.txt`.
 
 ### Artefak evaluasi
 
@@ -161,13 +190,26 @@ tabel per intent, dan contoh kesalahan ada di
 - `confusion_matrix_keyword.png`, `confusion_matrix_fuzzy.png`,
   `confusion_matrix_full.png` — confusion matrix tiap konfigurasi.
 - `perbandingan_konfigurasi.csv` — tabel akurasi.
+- `perbandingan_akurasi.png` — grafik perbandingan akurasi tiga konfigurasi.
+- `distribusi_metode.png` — distribusi metode pencocokan pada pipeline penuh.
 - `kesalahan_analisis.csv` — daftar misclassification per konfigurasi.
 - `detail_prediksi.csv` — prediksi semua kalimat untuk audit.
 - `screenshot_chat_ui.jpeg` — contoh tangkapan layar antarmuka chat.
 
+Frontend tidak membaca CSV secara langsung. Jalankan ekspor setelah evaluasi
+atau setelah `data/*.json` berubah:
+
+```bash
+npm run export:data
+```
+
+Perintah ini menulis `src/data/{destinations,evaluation,meta}.json` dan menyalin
+artefak evaluasi ke `public/evaluasi/`. Salinan di `src/data/` adalah hasil
+generate; jangan diedit manual.
+
 ---
 
-## 🎯 Daftar Intent (14)
+## Daftar Intent (14)
 
 | No | Intent | Contoh Pertanyaan |
 |---:|---|---|
@@ -186,13 +228,13 @@ tabel per intent, dan contoh kesalahan ada di
 | 13 | `terima_kasih_pamit` | makasih, sampai jumpa |
 | 14 | `fallback` | pertanyaan di luar topik |
 
-Setiap intent memiliki minimal 10 pola (sebagian lebih) dan 2–3 respons.
-Pattern ditulis dalam bentuk frasa; saat runtime pola diproses dengan pipeline
-yang sama seperti input pengguna.
+Setiap intent memiliki minimal 10 pola (total 270 pola) dan 2–3 respons.
+Pattern ditulis sebagai frasa; saat runtime pola diproses dengan pipeline yang
+sama seperti input pengguna.
 
 ---
 
-## 🏝️ Daftar Destinasi (6)
+## Daftar Destinasi (11)
 
 | Destinasi | Wilayah | Jenis |
 |---|---|---|
@@ -202,6 +244,11 @@ yang sama seperti input pengguna.
 | Bintan Mangrove | Bintan | Ekowisata mangrove |
 | Jembatan Barelang | Batam | Ikon kota dan panorama |
 | Pulau Ranoh | Batam | Wisata alam pulau |
+| Pantai Melur | Batam | Pantai dan rekreasi keluarga |
+| Pulau Abang | Batam | Snorkeling dan diving |
+| Pulau Benan | Lingga | Pulau dan snorkeling |
+| White Sands Island | Bintan | Pulau pasir putih dan snorkeling |
+| Treasure Bay Bintan | Bintan | Waterpark dan pantai buatan |
 
 Field yang tersedia di `data/destinations.json`: `nama`, `wilayah`, `jenis`,
 `deskripsi`, `lokasi`, `transportasi`, `tiket_jam_buka`, `aktivitas`,
@@ -209,7 +256,7 @@ Field yang tersedia di `data/destinations.json`: `nama`, `wilayah`, `jenis`,
 
 ---
 
-## ⚙️ Cara Kerja Singkat
+## Cara Kerja Singkat
 
 1. **Preprocessing** (`preprocessing.py`)
    - case folding → pembersihan URL/tanda baca/angka → normalisasi slang →
@@ -235,7 +282,46 @@ Field yang tersedia di `data/destinations.json`: `nama`, `wilayah`, `jenis`,
 
 ---
 
-## ⚠️ Disclaimer Data
+## Pengujian
+
+```bash
+python -m pytest
+```
+
+- `tests/test_parity.py` membandingkan intent dari API dengan pipeline penuh
+  pada seluruh 103 kalimat `detail_prediksi.csv`. Target paritas: **103/103**.
+- `tests/test_percakapan.py` menguji konteks lanjutan, `pending_intent`, typo
+  nama destinasi, pertanyaan luar domain, dan validasi input API.
+
+---
+
+## Deploy ke Vercel
+
+1. Impor repositori ini di Vercel.
+2. Framework terdeteksi sebagai **Vite**; biarkan `npm run build` dan `dist`.
+3. Vercel Function `api/index.py` memakai Python **3.12** (lihat `.python-version`)
+   dan hanya memasang `requirements.txt`.
+4. `vercel.json` menyertakan `data/**` ke bundle function dan mengarahkan
+   `/api/*` ke `api/index.py`.
+
+Jika CLI dipakai:
+
+```bash
+npm i -g vercel
+vercel            # preview
+vercel --prod     # produksi
+```
+
+Pastikan seluruh `data/*.json` dan `hasil_evaluasi/` yang dirujuk frontend sudah
+ter-commit, karena build Vercel tidak menjalankan Python untuk mengekspor data.
+
+Catatan kompatibilitas: mesin pengembangan saat ini memakai Python 3.11.9,
+sedangkan Vercel memakai 3.12. Jalankan `python -m pytest` dan uji API setelah
+deploy untuk memastikan hasil tetap sama.
+
+---
+
+## Disclaimer Data
 
 Data destinasi disusun dari pengetahuan umum dan sumber terbuka (dinas
 pariwisata, pengelola kawasan, Google Maps). **Harga tiket, jam buka, tarif
@@ -246,19 +332,21 @@ tiket atau penginapan.
 
 ---
 
-## 🛠️ Troubleshooting
+## Troubleshooting
 
 | Masalah | Solusi |
 |---|---|
-| `ModuleNotFoundError: No module named 'Sastrawi'` | Aktifkan venv lalu `pip install -r requirements.txt`. |
+| `ModuleNotFoundError: No module named 'Sastrawi'` | Aktifkan venv lalu `pip install -r requirements-dev.txt`. |
+| Chat menampilkan "Tidak dapat menghubungi mesin NLP" | Pastikan `npm run dev:api` berjalan di port 5328. |
 | Streamlit port sudah dipakai | `streamlit run app.py --server.port 8502`. |
 | Font/emoji tidak tampil | Gunakan browser modern (Chrome/Edge/Firefox terbaru). |
 | Hasil evaluasi berbeda | Pastikan `data/test_set.csv` dan `data/intents.json` tidak diubah; jalankan ulang `python evaluasi.py`. |
+| Data frontend tidak sinkron | Jalankan `npm run export:data` lalu build ulang. |
 | Ingin mengubah ambang | Ubah `fuzzy_threshold` / `tfidf_threshold` pada `Chatbot(...)` di `chatbot.py` atau `evaluasi.py`. |
 
 ---
 
-## 👥 Tim
+## Tim
 
 Kelompok 8 — Teknik Informatika FTTK UMRAH:
 

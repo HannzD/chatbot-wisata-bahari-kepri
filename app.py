@@ -74,10 +74,13 @@ def load_chatbot() -> Chatbot:
 
 chatbot = load_chatbot()
 
+DESTINATION_NAMES = [dest["nama"] for dest in chatbot.destinations.values()]
+
 WELCOME_MESSAGE = (
     "Selamat datang di **Asisten Wisata Bahari Kepulauan Riau** 🌊\n\n"
-    "Saya bisa membantu informasi 6 destinasi: Pulau Penyengat, Pantai Trikora, "
-    "Lagoi Bay, Bintan Mangrove, Jembatan Barelang, dan Pulau Ranoh.\n\n"
+    f"Saya bisa membantu informasi {len(DESTINATION_NAMES)} destinasi: "
+    + ", ".join(DESTINATION_NAMES[:-1])
+    + f", dan {DESTINATION_NAMES[-1]}.\n\n"
     "Tanyakan lokasi, transportasi, tiket, aktivitas, waktu terbaik, kuliner, "
     "penginapan, atau edukasi mangrove. Bisa pakai bahasa santai juga, kok."
 )
@@ -179,8 +182,8 @@ st.markdown(
 )
 
 col1, col2, col3 = st.columns(3)
-col1.metric("Destinasi", "6")
-col2.metric("Intent", "14")
+col1.metric("Destinasi", str(len(chatbot.destinations)))
+col2.metric("Intent", str(len(chatbot.intents)))
 col3.metric("Tahap pencocokan", "3")
 
 st.markdown(
