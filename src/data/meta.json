@@ -1,0 +1,143 @@
+{
+  "destinations_count": 11,
+  "intents_count": 14,
+  "max_message_length": 500,
+  "thresholds": {
+    "fuzzy": 78.0,
+    "tfidf": 0.25
+  },
+  "wilayah": [
+    "Batam",
+    "Bintan",
+    "Lingga",
+    "Tanjungpinang"
+  ],
+  "intents": [
+    {
+      "tag": "sapaan",
+      "label": "Sapaan",
+      "pattern_count": 15,
+      "contoh": [
+        "halo",
+        "hai"
+      ]
+    },
+    {
+      "tag": "daftar_destinasi",
+      "label": "Daftar destinasi",
+      "pattern_count": 22,
+      "contoh": [
+        "wisata apa saja di kepri",
+        "wisata apa saja"
+      ]
+    },
+    {
+      "tag": "rekomendasi_destinasi",
+      "label": "Rekomendasi destinasi",
+      "pattern_count": 24,
+      "contoh": [
+        "rekomendasi destinasi",
+        "rekomendasi wisata"
+      ]
+    },
+    {
+      "tag": "info_destinasi",
+      "label": "Info destinasi",
+      "pattern_count": 20,
+      "contoh": [
+        "ceritakan tentang",
+        "cerita singkat"
+      ]
+    },
+    {
+      "tag": "lokasi",
+      "label": "Lokasi",
+      "pattern_count": 20,
+      "contoh": [
+        "lokasi",
+        "lokasinya"
+      ]
+    },
+    {
+      "tag": "transportasi",
+      "label": "Transportasi",
+      "pattern_count": 21,
+      "contoh": [
+        "cara ke",
+        "cara menuju"
+      ]
+    },
+    {
+      "tag": "tiket_jam_buka",
+      "label": "Tiket & jam buka",
+      "pattern_count": 19,
+      "contoh": [
+        "harga tiket",
+        "tiket masuk"
+      ]
+    },
+    {
+      "tag": "aktivitas",
+      "label": "Aktivitas",
+      "pattern_count": 19,
+      "contoh": [
+        "aktivitas",
+        "aktivitasnya"
+      ]
+    },
+    {
+      "tag": "waktu_terbaik",
+      "label": "Waktu terbaik",
+      "pattern_count": 20,
+      "contoh": [
+        "waktu terbaik",
+        "waktu bagus"
+      ]
+    },
+    {
+      "tag": "kuliner",
+      "label": "Kuliner",
+      "pattern_count": 18,
+      "contoh": [
+        "makanan khas",
+        "makanan"
+      ]
+    },
+    {
+      "tag": "penginapan",
+      "label": "Penginapan",
+      "pattern_count": 21,
+      "contoh": [
+        "penginapan",
+        "penginapan dekat"
+      ]
+    },
+    {
+      "tag": "edukasi_mangrove",
+      "label": "Edukasi mangrove",
+      "pattern_count": 17,
+      "contoh": [
+        "mangrove",
+        "bakau"
+      ]
+    },
+    {
+      "tag": "terima_kasih_pamit",
+      "label": "Terima kasih & pamit",
+      "pattern_count": 16,
+      "contoh": [
+        "terima kasih",
+        "terimakasih"
+      ]
+    },
+    {
+      "tag": "fallback",
+      "label": "Di luar topik",
+      "pattern_count": 18,
+      "contoh": [
+        "siapa presiden indonesia",
+        "siapa presiden amerika"
+      ]
+    }
+  ]
+}

@@ -1,7 +1,6 @@
-streamlit>=1.32,<2.0
+# Dependensi runtime untuk Vercel Function (/api/index.py).
+# Tidak memasukkan Streamlit, pandas, matplotlib, atau seaborn agar bundle
+# Python tetap jauh di bawah batas 500 MB uncompressed.
 Sastrawi==1.0.1
-rapidfuzz>=3.6,<4.0
-scikit-learn>=1.3,<2.0
-pandas>=2.0,<4.0
-matplotlib>=3.8,<4.0
-seaborn>=0.13,<1.0
+rapidfuzz==3.14.7
+scikit-learn==1.9.1

@@ -1,0 +1,4 @@
+﻿konfigurasi,deskripsi,akurasi,akurasi_persen,benar,total
+keyword_only,Keyword / rule-based pattern matching,0.8544,85.44,88,103
+keyword_fuzzy,Keyword + fuzzy matching (rapidfuzz),0.9029,90.29,93,103
+keyword_fuzzy_tfidf,Keyword + fuzzy + TF-IDF cosine similarity,0.9223,92.23,95,103

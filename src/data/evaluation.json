@@ -1,0 +1,1405 @@
+{
+  "generated_at": "2026-12-05T01:02:29.789251+00:00",
+  "thresholds": {
+    "fuzzy": 78.0,
+    "tfidf": 0.25
+  },
+  "total_test": 103,
+  "configs": [
+    {
+      "key": "keyword_only",
+      "label": "Keyword only",
+      "short": "Keyword",
+      "description": "Keyword / rule-based pattern matching",
+      "accuracy": 85.44,
+      "correct": 88,
+      "total": 103
+    },
+    {
+      "key": "keyword_fuzzy",
+      "label": "Keyword + Fuzzy",
+      "short": "Fuzzy",
+      "description": "Keyword + fuzzy matching (rapidfuzz)",
+      "accuracy": 90.29,
+      "correct": 93,
+      "total": 103
+    },
+    {
+      "key": "keyword_fuzzy_tfidf",
+      "label": "Keyword + Fuzzy + TF-IDF",
+      "short": "TF-IDF",
+      "description": "Keyword + fuzzy + TF-IDF cosine similarity",
+      "accuracy": 92.23,
+      "correct": 95,
+      "total": 103
+    }
+  ],
+  "per_intent": [
+    {
+      "intent": "sapaan",
+      "label": "Sapaan",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 6
+    },
+    {
+      "intent": "daftar_destinasi",
+      "label": "Daftar destinasi",
+      "precision": 0.8571,
+      "recall": 1.0,
+      "f1": 0.9231,
+      "support": 6
+    },
+    {
+      "intent": "rekomendasi_destinasi",
+      "label": "Rekomendasi destinasi",
+      "precision": 0.6667,
+      "recall": 0.6,
+      "f1": 0.6316,
+      "support": 10
+    },
+    {
+      "intent": "info_destinasi",
+      "label": "Info destinasi",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 11
+    },
+    {
+      "intent": "lokasi",
+      "label": "Lokasi",
+      "precision": 0.8,
+      "recall": 1.0,
+      "f1": 0.8889,
+      "support": 8
+    },
+    {
+      "intent": "transportasi",
+      "label": "Transportasi",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 8
+    },
+    {
+      "intent": "tiket_jam_buka",
+      "label": "Tiket & jam buka",
+      "precision": 0.8889,
+      "recall": 1.0,
+      "f1": 0.9412,
+      "support": 8
+    },
+    {
+      "intent": "aktivitas",
+      "label": "Aktivitas",
+      "precision": 1.0,
+      "recall": 0.7,
+      "f1": 0.8235,
+      "support": 10
+    },
+    {
+      "intent": "waktu_terbaik",
+      "label": "Waktu terbaik",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 6
+    },
+    {
+      "intent": "kuliner",
+      "label": "Kuliner",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 5
+    },
+    {
+      "intent": "penginapan",
+      "label": "Penginapan",
+      "precision": 0.875,
+      "recall": 1.0,
+      "f1": 0.9333,
+      "support": 7
+    },
+    {
+      "intent": "edukasi_mangrove",
+      "label": "Edukasi mangrove",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 5
+    },
+    {
+      "intent": "terima_kasih_pamit",
+      "label": "Terima kasih & pamit",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 5
+    },
+    {
+      "intent": "fallback",
+      "label": "Di luar topik",
+      "precision": 1.0,
+      "recall": 0.875,
+      "f1": 0.9333,
+      "support": 8
+    }
+  ],
+  "per_intent_by_config": {
+    "keyword_only": [
+      {
+        "intent": "sapaan",
+        "label": "Sapaan",
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 6
+      },
+      {
+        "intent": "daftar_destinasi",
+        "label": "Daftar destinasi",
+        "precision": 1.0,
+        "recall": 0.8333,
+        "f1": 0.9091,
+        "support": 6
+      },
+      {
+        "intent": "rekomendasi_destinasi",
+        "label": "Rekomendasi destinasi",
+        "precision": 0.8571,
+        "recall": 0.6,
+        "f1": 0.7059,
+        "support": 10
+      },
+      {
+        "intent": "info_destinasi",
+        "label": "Info destinasi",
+        "precision": 1.0,
+        "recall": 0.9091,
+        "f1": 0.9524,
+        "support": 11
+      },
+      {
+        "intent": "lokasi",
+        "label": "Lokasi",
+        "precision": 0.8,
+        "recall": 1.0,
+        "f1": 0.8889,
+        "support": 8
+      },
+      {
+        "intent": "transportasi",
+        "label": "Transportasi",
+        "precision": 1.0,
+        "recall": 0.875,
+        "f1": 0.9333,
+        "support": 8
+      },
+      {
+        "intent": "tiket_jam_buka",
+        "label": "Tiket & jam buka",
+        "precision": 0.8889,
+        "recall": 1.0,
+        "f1": 0.9412,
+        "support": 8
+      },
+      {
+        "intent": "aktivitas",
+        "label": "Aktivitas",
+        "precision": 1.0,
+        "recall": 0.7,
+        "f1": 0.8235,
+        "support": 10
+      },
+      {
+        "intent": "waktu_terbaik",
+        "label": "Waktu terbaik",
+        "precision": 1.0,
+        "recall": 0.8333,
+        "f1": 0.9091,
+        "support": 6
+      },
+      {
+        "intent": "kuliner",
+        "label": "Kuliner",
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 5
+      },
+      {
+        "intent": "penginapan",
+        "label": "Penginapan",
+        "precision": 1.0,
+        "recall": 0.7143,
+        "f1": 0.8333,
+        "support": 7
+      },
+      {
+        "intent": "edukasi_mangrove",
+        "label": "Edukasi mangrove",
+        "precision": 1.0,
+        "recall": 0.8,
+        "f1": 0.8889,
+        "support": 5
+      },
+      {
+        "intent": "terima_kasih_pamit",
+        "label": "Terima kasih & pamit",
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 5
+      },
+      {
+        "intent": "fallback",
+        "label": "Di luar topik",
+        "precision": 0.3889,
+        "recall": 0.875,
+        "f1": 0.5385,
+        "support": 8
+      }
+    ],
+    "keyword_fuzzy": [
+      {
+        "intent": "sapaan",
+        "label": "Sapaan",
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 6
+      },
+      {
+        "intent": "daftar_destinasi",
+        "label": "Daftar destinasi",
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 6
+      },
+      {
+        "intent": "rekomendasi_destinasi",
+        "label": "Rekomendasi destinasi",
+        "precision": 0.6667,
+        "recall": 0.6,
+        "f1": 0.6316,
+        "support": 10
+      },
+      {
+        "intent": "info_destinasi",
+        "label": "Info destinasi",
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 11
+      },
+      {
+        "intent": "lokasi",
+        "label": "Lokasi",
+        "precision": 0.8,
+        "recall": 1.0,
+        "f1": 0.8889,
+        "support": 8
+      },
+      {
+        "intent": "transportasi",
+        "label": "Transportasi",
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 8
+      },
+      {
+        "intent": "tiket_jam_buka",
+        "label": "Tiket & jam buka",
+        "precision": 0.8889,
+        "recall": 1.0,
+        "f1": 0.9412,
+        "support": 8
+      },
+      {
+        "intent": "aktivitas",
+        "label": "Aktivitas",
+        "precision": 1.0,
+        "recall": 0.7,
+        "f1": 0.8235,
+        "support": 10
+      },
+      {
+        "intent": "waktu_terbaik",
+        "label": "Waktu terbaik",
+        "precision": 1.0,
+        "recall": 0.8333,
+        "f1": 0.9091,
+        "support": 6
+      },
+      {
+        "intent": "kuliner",
+        "label": "Kuliner",
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 5
+      },
+      {
+        "intent": "penginapan",
+        "label": "Penginapan",
+        "precision": 0.8571,
+        "recall": 0.8571,
+        "f1": 0.8571,
+        "support": 7
+      },
+      {
+        "intent": "edukasi_mangrove",
+        "label": "Edukasi mangrove",
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 5
+      },
+      {
+        "intent": "terima_kasih_pamit",
+        "label": "Terima kasih & pamit",
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 5
+      },
+      {
+        "intent": "fallback",
+        "label": "Di luar topik",
+        "precision": 0.7,
+        "recall": 0.875,
+        "f1": 0.7778,
+        "support": 8
+      }
+    ],
+    "keyword_fuzzy_tfidf": [
+      {
+        "intent": "sapaan",
+        "label": "Sapaan",
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 6
+      },
+      {
+        "intent": "daftar_destinasi",
+        "label": "Daftar destinasi",
+        "precision": 0.8571,
+        "recall": 1.0,
+        "f1": 0.9231,
+        "support": 6
+      },
+      {
+        "intent": "rekomendasi_destinasi",
+        "label": "Rekomendasi destinasi",
+        "precision": 0.6667,
+        "recall": 0.6,
+        "f1": 0.6316,
+        "support": 10
+      },
+      {
+        "intent": "info_destinasi",
+        "label": "Info destinasi",
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 11
+      },
+      {
+        "intent": "lokasi",
+        "label": "Lokasi",
+        "precision": 0.8,
+        "recall": 1.0,
+        "f1": 0.8889,
+        "support": 8
+      },
+      {
+        "intent": "transportasi",
+        "label": "Transportasi",
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 8
+      },
+      {
+        "intent": "tiket_jam_buka",
+        "label": "Tiket & jam buka",
+        "precision": 0.8889,
+        "recall": 1.0,
+        "f1": 0.9412,
+        "support": 8
+      },
+      {
+        "intent": "aktivitas",
+        "label": "Aktivitas",
+        "precision": 1.0,
+        "recall": 0.7,
+        "f1": 0.8235,
+        "support": 10
+      },
+      {
+        "intent": "waktu_terbaik",
+        "label": "Waktu terbaik",
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 6
+      },
+      {
+        "intent": "kuliner",
+        "label": "Kuliner",
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 5
+      },
+      {
+        "intent": "penginapan",
+        "label": "Penginapan",
+        "precision": 0.875,
+        "recall": 1.0,
+        "f1": 0.9333,
+        "support": 7
+      },
+      {
+        "intent": "edukasi_mangrove",
+        "label": "Edukasi mangrove",
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 5
+      },
+      {
+        "intent": "terima_kasih_pamit",
+        "label": "Terima kasih & pamit",
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 5
+      },
+      {
+        "intent": "fallback",
+        "label": "Di luar topik",
+        "precision": 1.0,
+        "recall": 0.875,
+        "f1": 0.9333,
+        "support": 8
+      }
+    ]
+  },
+  "confusion": {
+    "keyword_only": {
+      "labels": [
+        "sapaan",
+        "daftar_destinasi",
+        "rekomendasi_destinasi",
+        "info_destinasi",
+        "lokasi",
+        "transportasi",
+        "tiket_jam_buka",
+        "aktivitas",
+        "waktu_terbaik",
+        "kuliner",
+        "penginapan",
+        "edukasi_mangrove",
+        "terima_kasih_pamit",
+        "fallback"
+      ],
+      "matrix": [
+        [
+          6,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          5,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          6,
+          0,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          0,
+          10,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          8,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          7,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          8,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          7,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          5,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          5,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          5,
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          4,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          5,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          7
+        ]
+      ]
+    },
+    "keyword_fuzzy": {
+      "labels": [
+        "sapaan",
+        "daftar_destinasi",
+        "rekomendasi_destinasi",
+        "info_destinasi",
+        "lokasi",
+        "transportasi",
+        "tiket_jam_buka",
+        "aktivitas",
+        "waktu_terbaik",
+        "kuliner",
+        "penginapan",
+        "edukasi_mangrove",
+        "terima_kasih_pamit",
+        "fallback"
+      ],
+      "matrix": [
+        [
+          6,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          6,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          6,
+          0,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          11,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          8,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          8,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          8,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          3,
+          0,
+          0,
+          0,
+          0,
+          7,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          5,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          5,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          6,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          5,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          5,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          7
+        ]
+      ]
+    },
+    "keyword_fuzzy_tfidf": {
+      "labels": [
+        "sapaan",
+        "daftar_destinasi",
+        "rekomendasi_destinasi",
+        "info_destinasi",
+        "lokasi",
+        "transportasi",
+        "tiket_jam_buka",
+        "aktivitas",
+        "waktu_terbaik",
+        "kuliner",
+        "penginapan",
+        "edukasi_mangrove",
+        "terima_kasih_pamit",
+        "fallback"
+      ],
+      "matrix": [
+        [
+          6,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          6,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          6,
+          0,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          11,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          8,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          8,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          8,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          3,
+          0,
+          0,
+          0,
+          0,
+          7,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          6,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          5,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          7,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          5,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          5,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          7
+        ]
+      ]
+    }
+  },
+  "method_counts": {
+    "keyword_only": {
+      "keyword": 85,
+      "fallback": 18
+    },
+    "keyword_fuzzy": {
+      "keyword": 85,
+      "fuzzy": 13,
+      "fallback": 5
+    },
+    "keyword_fuzzy_tfidf": {
+      "keyword": 85,
+      "fuzzy": 13,
+      "tfidf": 3,
+      "fallback": 2
+    }
+  },
+  "error_counts": {
+    "keyword_only": 15,
+    "keyword_fuzzy": 10,
+    "keyword_fuzzy_tfidf": 8
+  },
+  "errors": [
+    {
+      "sentence": "Berapa harga tiket pesawat ke Batam?",
+      "expected": "fallback",
+      "expected_label": "Di luar topik",
+      "predicted": "tiket_jam_buka",
+      "predicted_label": "Tiket & jam buka",
+      "method": "keyword",
+      "score": 0.3333,
+      "cause": "Frasa umum 'harga tiket' memicu keyword sebelum konteks luar topik diperiksa."
+    },
+    {
+      "sentence": "Apakah bisa snorkeling di sana?",
+      "expected": "aktivitas",
+      "expected_label": "Aktivitas",
+      "predicted": "rekomendasi_destinasi",
+      "predicted_label": "Rekomendasi destinasi",
+      "method": "fuzzy",
+      "score": 0.8667,
+      "cause": "Token 'snorkeling' sangat mirip dengan pola rekomendasi; maksud kalimat adalah menanyakan aktivitas."
+    },
+    {
+      "sentence": "Pulau Abang cocok buat snorkeling gak",
+      "expected": "aktivitas",
+      "expected_label": "Aktivitas",
+      "predicted": "rekomendasi_destinasi",
+      "predicted_label": "Rekomendasi destinasi",
+      "method": "keyword",
+      "score": 0.2,
+      "cause": "Nama destinasi dan kata 'snorkeling' memicu pola rekomendasi, bukan pola aktivitas."
+    },
+    {
+      "sentence": "Pulau mana yang bagus buat lihat ikan nemo",
+      "expected": "rekomendasi_destinasi",
+      "expected_label": "Rekomendasi destinasi",
+      "predicted": "lokasi",
+      "predicted_label": "Lokasi",
+      "method": "keyword",
+      "score": 0.1429,
+      "cause": "Kata 'pulau' dan 'mana' memicu pola lokasi; isyarat minat 'nemo' tidak cukup kuat."
+    },
+    {
+      "sentence": "Bisa snorkeling di White Sands Island",
+      "expected": "aktivitas",
+      "expected_label": "Aktivitas",
+      "predicted": "rekomendasi_destinasi",
+      "predicted_label": "Rekomendasi destinasi",
+      "method": "fuzzy",
+      "score": 0.8,
+      "cause": "Kemiripan fuzzy dengan pola rekomendasi yang mengandung kata 'snorkeling'."
+    },
+    {
+      "sentence": "Pulau eksklusif buat honeymoon di mana",
+      "expected": "rekomendasi_destinasi",
+      "expected_label": "Rekomendasi destinasi",
+      "predicted": "lokasi",
+      "predicted_label": "Lokasi",
+      "method": "keyword",
+      "score": 0.2,
+      "cause": "Frasa 'di mana' memicu keyword lokasi; preferensi 'eksklusif' tidak terpetakan ke rekomendasi."
+    },
+    {
+      "sentence": "Ada waterpark di Bintan gak",
+      "expected": "rekomendasi_destinasi",
+      "expected_label": "Rekomendasi destinasi",
+      "predicted": "daftar_destinasi",
+      "predicted_label": "Daftar destinasi",
+      "method": "tfidf",
+      "score": 0.5219,
+      "cause": "TF-IDF menilai kedekatan dengan pola daftar destinasi karena kata 'Bintan' dan 'waterpark'."
+    },
+    {
+      "sentence": "Pulau Benann recommended gak",
+      "expected": "rekomendasi_destinasi",
+      "expected_label": "Rekomendasi destinasi",
+      "predicted": "penginapan",
+      "predicted_label": "Penginapan",
+      "method": "fuzzy",
+      "score": 0.8148,
+      "cause": "Typo 'Benann' dan kata 'recommended' membuat fuzzy condong ke pola penginapan."
+    }
+  ],
+  "intent_distribution": [
+    {
+      "intent": "info_destinasi",
+      "label": "Info destinasi",
+      "count": 11
+    },
+    {
+      "intent": "rekomendasi_destinasi",
+      "label": "Rekomendasi destinasi",
+      "count": 10
+    },
+    {
+      "intent": "aktivitas",
+      "label": "Aktivitas",
+      "count": 10
+    },
+    {
+      "intent": "lokasi",
+      "label": "Lokasi",
+      "count": 8
+    },
+    {
+      "intent": "transportasi",
+      "label": "Transportasi",
+      "count": 8
+    },
+    {
+      "intent": "tiket_jam_buka",
+      "label": "Tiket & jam buka",
+      "count": 8
+    },
+    {
+      "intent": "fallback",
+      "label": "Di luar topik",
+      "count": 8
+    },
+    {
+      "intent": "penginapan",
+      "label": "Penginapan",
+      "count": 7
+    },
+    {
+      "intent": "sapaan",
+      "label": "Sapaan",
+      "count": 6
+    },
+    {
+      "intent": "daftar_destinasi",
+      "label": "Daftar destinasi",
+      "count": 6
+    },
+    {
+      "intent": "waktu_terbaik",
+      "label": "Waktu terbaik",
+      "count": 6
+    },
+    {
+      "intent": "kuliner",
+      "label": "Kuliner",
+      "count": 5
+    },
+    {
+      "intent": "edukasi_mangrove",
+      "label": "Edukasi mangrove",
+      "count": 5
+    },
+    {
+      "intent": "terima_kasih_pamit",
+      "label": "Terima kasih & pamit",
+      "count": 5
+    }
+  ]
+}

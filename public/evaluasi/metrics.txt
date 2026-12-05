@@ -1,0 +1,154 @@
+﻿==============================================================================
+LAPORAN EVALUASI CHATBOT WISATA BAHARI KEPULAUAN RIAU
+Kelompok 8 — Kecerdasan Buatan — Teknik Informatika FTTK UMRAH
+==============================================================================
+Jumlah data uji (setelah validasi): 103 kalimat
+Jumlah intent                      : 14
+Ambang fuzzy                       : 78 (token_set_ratio)
+Ambang TF-IDF                      : 0.25 (cosine similarity)
+
+------------------------------------------------------------------------------
+DISTRIBUSI INTENT DI TEST SET (COVERAGE CHECK)
+------------------------------------------------------------------------------
+  [OK] aktivitas                : 10 kalimat
+  [OK] daftar_destinasi         : 6 kalimat
+  [OK] edukasi_mangrove         : 5 kalimat
+  [OK] fallback                 : 8 kalimat
+  [OK] info_destinasi           : 11 kalimat
+  [OK] kuliner                  : 5 kalimat
+  [OK] lokasi                   : 8 kalimat
+  [OK] penginapan               : 7 kalimat
+  [OK] rekomendasi_destinasi    : 10 kalimat
+  [OK] sapaan                   : 6 kalimat
+  [OK] terima_kasih_pamit       : 5 kalimat
+  [OK] tiket_jam_buka           : 8 kalimat
+  [OK] transportasi             : 8 kalimat
+  [OK] waktu_terbaik            : 6 kalimat
+
+------------------------------------------------------------------------------
+KONFIGURASI (KEYWORD_ONLY): Keyword / rule-based pattern matching
+------------------------------------------------------------------------------
+Akurasi : 0.8544 (85.44%)
+Benar   : 88 dari 103 kalimat
+Metode  : {'keyword': 85, 'fallback': 18}
+
+                       precision    recall  f1-score   support
+
+               sapaan      1.000     1.000     1.000         6
+     daftar_destinasi      1.000     0.833     0.909         6
+rekomendasi_destinasi      0.857     0.600     0.706        10
+       info_destinasi      1.000     0.909     0.952        11
+               lokasi      0.800     1.000     0.889         8
+         transportasi      1.000     0.875     0.933         8
+       tiket_jam_buka      0.889     1.000     0.941         8
+            aktivitas      1.000     0.700     0.824        10
+        waktu_terbaik      1.000     0.833     0.909         6
+              kuliner      1.000     1.000     1.000         5
+           penginapan      1.000     0.714     0.833         7
+     edukasi_mangrove      1.000     0.800     0.889         5
+   terima_kasih_pamit      1.000     1.000     1.000         5
+             fallback      0.389     0.875     0.538         8
+
+             accuracy                          0.854       103
+            macro avg      0.924     0.867     0.880       103
+         weighted avg      0.915     0.854     0.868       103
+
+
+Top misclassification (label_sebenarnya -> prediksi):
+  • aktivitas                -> fallback                 : 2 kalimat
+  • rekomendasi_destinasi    -> fallback                 : 2 kalimat
+  • penginapan               -> fallback                 : 2 kalimat
+  • rekomendasi_destinasi    -> lokasi                   : 2 kalimat
+  • aktivitas                -> rekomendasi_destinasi    : 1 kalimat
+  • daftar_destinasi         -> fallback                 : 1 kalimat
+  • edukasi_mangrove         -> fallback                 : 1 kalimat
+  • info_destinasi           -> fallback                 : 1 kalimat
+  • fallback                 -> tiket_jam_buka           : 1 kalimat
+  • transportasi             -> fallback                 : 1 kalimat
+
+------------------------------------------------------------------------------
+KONFIGURASI (KEYWORD_FUZZY): Keyword + fuzzy matching (rapidfuzz)
+------------------------------------------------------------------------------
+Akurasi : 0.9029 (90.29%)
+Benar   : 93 dari 103 kalimat
+Metode  : {'keyword': 85, 'fuzzy': 13, 'fallback': 5}
+
+                       precision    recall  f1-score   support
+
+               sapaan      1.000     1.000     1.000         6
+     daftar_destinasi      1.000     1.000     1.000         6
+rekomendasi_destinasi      0.667     0.600     0.632        10
+       info_destinasi      1.000     1.000     1.000        11
+               lokasi      0.800     1.000     0.889         8
+         transportasi      1.000     1.000     1.000         8
+       tiket_jam_buka      0.889     1.000     0.941         8
+            aktivitas      1.000     0.700     0.824        10
+        waktu_terbaik      1.000     0.833     0.909         6
+              kuliner      1.000     1.000     1.000         5
+           penginapan      0.857     0.857     0.857         7
+     edukasi_mangrove      1.000     1.000     1.000         5
+   terima_kasih_pamit      1.000     1.000     1.000         5
+             fallback      0.700     0.875     0.778         8
+
+             accuracy                          0.903       103
+            macro avg      0.922     0.919     0.916       103
+         weighted avg      0.910     0.903     0.902       103
+
+
+Top misclassification (label_sebenarnya -> prediksi):
+  • aktivitas                -> rekomendasi_destinasi    : 3 kalimat
+  • rekomendasi_destinasi    -> lokasi                   : 2 kalimat
+  • fallback                 -> tiket_jam_buka           : 1 kalimat
+  • penginapan               -> fallback                 : 1 kalimat
+  • rekomendasi_destinasi    -> fallback                 : 1 kalimat
+  • rekomendasi_destinasi    -> penginapan               : 1 kalimat
+  • waktu_terbaik            -> fallback                 : 1 kalimat
+
+------------------------------------------------------------------------------
+KONFIGURASI (KEYWORD_FUZZY_TFIDF): Keyword + fuzzy + TF-IDF cosine similarity
+------------------------------------------------------------------------------
+Akurasi : 0.9223 (92.23%)
+Benar   : 95 dari 103 kalimat
+Metode  : {'keyword': 85, 'fuzzy': 13, 'tfidf': 3, 'fallback': 2}
+
+                       precision    recall  f1-score   support
+
+               sapaan      1.000     1.000     1.000         6
+     daftar_destinasi      0.857     1.000     0.923         6
+rekomendasi_destinasi      0.667     0.600     0.632        10
+       info_destinasi      1.000     1.000     1.000        11
+               lokasi      0.800     1.000     0.889         8
+         transportasi      1.000     1.000     1.000         8
+       tiket_jam_buka      0.889     1.000     0.941         8
+            aktivitas      1.000     0.700     0.824        10
+        waktu_terbaik      1.000     1.000     1.000         6
+              kuliner      1.000     1.000     1.000         5
+           penginapan      0.875     1.000     0.933         7
+     edukasi_mangrove      1.000     1.000     1.000         5
+   terima_kasih_pamit      1.000     1.000     1.000         5
+             fallback      1.000     0.875     0.933         8
+
+             accuracy                          0.922       103
+            macro avg      0.935     0.941     0.934       103
+         weighted avg      0.927     0.922     0.920       103
+
+
+Top misclassification (label_sebenarnya -> prediksi):
+  • aktivitas                -> rekomendasi_destinasi    : 3 kalimat
+  • rekomendasi_destinasi    -> lokasi                   : 2 kalimat
+  • fallback                 -> tiket_jam_buka           : 1 kalimat
+  • rekomendasi_destinasi    -> daftar_destinasi         : 1 kalimat
+  • rekomendasi_destinasi    -> penginapan               : 1 kalimat
+
+==============================================================================
+PERBANDINGAN AKURASI KONFIGURASI
+==============================================================================
+        konfigurasi  akurasi_persen  benar  total
+       keyword_only           85.44     88    103
+      keyword_fuzzy           90.29     93    103
+keyword_fuzzy_tfidf           92.23     95    103
+
+Total kesalahan pada pipeline penuh: 8
+
+Catatan: data destinasi bersifat statis dan perlu diverifikasi
+ke sumber resmi dinas pariwisata/pengelola destinasi.
