@@ -14,7 +14,7 @@
     "penginapan": "Penginapan banyak tersedia di Kota Tanjungpinang dalam bentuk hotel dan homestay, bukan di pulau. Menginap di Tanjungpinang memudahkan akses perahu pada pagi hari.",
     "sumber": "Dinas Pariwisata Kota Tanjungpinang; Google Maps; artikel budaya Melayu Riau-Lingga. Data perlu diverifikasi ulang ke sumber resmi.",
     "wilayah_utama": "Tanjungpinang",
-    "foto": null
+    "foto": "/foto/pulau_penyengat.jpg"
   },
   {
     "id": "pantai_trikora",
@@ -31,7 +31,7 @@
     "penginapan": "Tersedia homestay, guest house, dan resor sederhana di sekitar Trikora. Untuk pilihan lebih lengkap, menginaplah di Tanjungpinang atau Lagoi.",
     "sumber": "Dinas Pariwisata Kabupaten Bintan; Google Maps; situs pengelola kawasan. Data perlu diverifikasi ulang ke sumber resmi.",
     "wilayah_utama": "Bintan",
-    "foto": null
+    "foto": "/foto/pantai_trikora.jpg"
   },
   {
     "id": "lagoi_bay",
@@ -48,7 +48,7 @@
     "penginapan": "Banyak resor bintang 4–5, villa, dan hotel di kawasan Bintan Resorts. Pemesanan sebaiknya dilakukan lebih awal pada musim liburan.",
     "sumber": "Bintan Resorts; Dinas Pariwisata Kabupaten Bintan; Google Maps. Data perlu diverifikasi ulang ke sumber resmi.",
     "wilayah_utama": "Bintan",
-    "foto": null
+    "foto": "/foto/lagoi_bay.jpg"
   },
   {
     "id": "bintan_mangrove",
@@ -65,7 +65,7 @@
     "penginapan": "Menginap di Lagoi Bay atau Tanjungpinang. Beberapa paket ekowisata menyediakan antar-jemput dari hotel.",
     "sumber": "Pengelola Bintan Mangrove; Dinas Pariwisata Kabupaten Bintan; Google Maps. Data perlu diverifikasi ulang ke sumber resmi.",
     "wilayah_utama": "Bintan",
-    "foto": null
+    "foto": "/foto/bintan_mangrove.jpg"
   },
   {
     "id": "jembatan_barelang",
@@ -82,7 +82,7 @@
     "penginapan": "Hotel dan homestay tersedia di Batam Center/Nagoya, sekitar 30–45 menit dari Barelang. Pilihan di sekitar jembatan terbatas.",
     "sumber": "Dinas Pariwisata Kota Batam; Google Maps; pengelola kawasan. Data perlu diverifikasi ulang ke sumber resmi.",
     "wilayah_utama": "Batam",
-    "foto": null
+    "foto": "/foto/jembatan_barelang.jpg"
   },
   {
     "id": "pulau_ranoh",
@@ -99,7 +99,7 @@
     "penginapan": "Belum banyak penginapan di Pulau Ranoh. Pilihan menginap ada di Pulau Abang, Batam Center, atau homestay nelayan. Camping di pulau memerlukan izin dan perlengkapan.",
     "sumber": "Dinas Pariwisata Kota Batam; Google Maps; komunitas wisata Pulau Abang. Data perlu diverifikasi ulang ke sumber resmi.",
     "wilayah_utama": "Batam",
-    "foto": null
+    "foto": "/foto/pulau_ranoh.jpg"
   },
   {
     "id": "pantai_melur",
@@ -116,7 +116,7 @@
     "penginapan": "Tidak ada penginapan di pantai; menginap di Batam Center atau Nagoya (30–45 menit dari lokasi) mulai Rp200.000/malam.",
     "sumber": "Sisparnas.com (Kemenpar), 'Pantai Melur', terverifikasi Dinas Pariwisata (jam operasional 08.00–24.00, tiket Rp15.000–Rp30.000); Kumparan.com, 'Pantai Melur Barelang di Kota Batam: Daya Tarik, Aktivitas, Tiket, dan Lokasi', 5 Mei 2025 (tiket dewasa Rp15.000, anak Rp5.000, parkir mobil Rp10.000, motor Rp5.000, akses kapan saja); Detik.com, 'Rekomendasi Destinasi Wisata Pantai di Batam', 1 April 2025 (tiket Rp5.000–Rp10.000); Tribunbatam.id, '8 Tempat Wisata di Batam', 25 Agustus 2025 (jam operasional 24 jam, tiket sekitar Rp10.000); Google Maps. Diakses 5 Desember 2026.",
     "wilayah_utama": "Batam",
-    "foto": null
+    "foto": "/foto/pantai_melur.jpg"
   },
   {
     "id": "pulau_abang",
@@ -133,7 +133,7 @@
     "penginapan": "Tersedia homestay warga di sekitar Pulau Abang dan Pulau Galang. Alternatif lain menginap di Batam Center lalu day-trip.",
     "sumber": "TribunTravel.com (Tribunnews), 'Pulau Abang Jadi Spot Snorkeling Favorit di Batam, Kepri, Wisatawan Bisa Lihat Ikan Nemo', 3 Juli 2025 (paket tour mulai Rp350.000/orang, termasuk kapal, makan siang, snack, alat snorkeling); Indozone.id (Riau), 'Panduan Lengkap Scuba Diving di Kepulauan Riau', 18 Mei 2026 (paket snorkeling Pulau Abang Rp330.000–Rp1.120.000/orang); GalangBahari.com, 'Paket Snorkeling Premium Pulau Abang', 13 Oktober 2025 (paket all-in-one, 2–3 spot snorkeling); Google Maps. Diakses 5 Desember 2026.",
     "wilayah_utama": "Batam",
-    "foto": null
+    "foto": "/foto/pulau_abang.jpg"
   },
   {
     "id": "pulau_benan",
@@ -150,7 +150,7 @@
     "penginapan": "Benan Island Resort (private resort) dengan harga kamar Rp388.000–Rp1.188.000 per malam. Tersedia juga homestay warga di sekitar pulau.",
     "sumber": "KepriPost.com (Pikiran Rakyat), 'Jadwal dan Harga Tiket Kapal Feri Batam – Benan Lingga pada Akhir Tahun 2025', 27 Desember 2025 (ferry Rp212.000, keberangkatan 11.00 WIB dari Telaga Punggur); TribunTravel.com (Tribunnews), 'Intip Pesona Benan Island Resort di Lingga, Kepri', 13 Juni 2025 (snorkeling Rp180.000/pax, catamaran Rp100.000/pax, pompong Rp100.000/3 jam, kamar resort Rp388.000–Rp1.188.000/malam, akses 35 menit speedboat dari Batam); KepriPost.com, 'Jadwal dan Tiket Kapal Ferry Batam Rute Telaga Punggur – Benan Lingga Juli 2025', 2 Juli 2025 (ferry Rp212.000). Diakses 5 Desember 2026.",
     "wilayah_utama": "Lingga",
-    "foto": null
+    "foto": "/foto/pulau_benan.jpg"
   },
   {
     "id": "white_sands_island",
@@ -167,7 +167,7 @@
     "penginapan": "Tidak ada penginapan di pulau (day trip). Menginap di Tanjungpinang atau kawasan Lagoi/Trikora.",
     "sumber": "BintanTourism.com, 'Snorkeling di Bintan: Menyapa Dunia Bawah Laut yang Memesona', 30 April 2026 (tiket masuk pulau sekitar Rp50.000/orang, terpisah dari paket snorkeling; paket mulai Rp299.000/orang); Tiket.com, 'Snorkeling, Kayaking & Fun Fishing at White Sand Island', (paket resmi operator); HappyToVisit.com, 'Bintan Island Snorkeling, Kayaking and Fun Fishing Activity', 29 November 2025 (full day activity, peralatan & guide termasuk); Google Maps. Diakses 5 Desember 2026.",
     "wilayah_utama": "Bintan",
-    "foto": null
+    "foto": "/foto/white_sands_island.jpg"
   },
   {
     "id": "treasure_bay_bintan",
@@ -184,6 +184,6 @@
     "penginapan": "Resor dan hotel di sekitar Lagoi/Teluk Sebong, mulai dari Rp500.000/malam. Terintegrasi dengan Bintan Resorts.",
     "sumber": "Sisparnas.com (Kemenpar), 'Treasure Bay Bintan', terverifikasi Dinas Pariwisata (jam operasional 09.00–18.00 WIB; tiket Rp120.000; paket Rp184.000; beroperasi sejak 2015); Tiket.com, 'Treasure Bay Bintan Entrance Ticket' (jam operasional 09.00–18.00, tiket mulai SGD 8.57); Traveloka.com, 'Treasure Bay Bintan' (jam operasional 09.00–18.00, tiket mulai RM 30.90); Viator.com, 'Indonesia: Treasure Bay Bintan Entry Ticket' (tiket masuk 1 hari); Expedia.com, 'Treasure Bay Bintan Entry Ticket' (jam operasional 09.00–21.00, ticketing 09.00–17.00). Diakses 5 Desember 2026.",
     "wilayah_utama": "Bintan",
-    "foto": null
+    "foto": "/foto/treasure_bay_bintan.jpg"
   }
 ]

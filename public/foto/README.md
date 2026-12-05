@@ -1,7 +1,7 @@
 # Folder foto destinasi
 
-Letakkan foto milik sendiri (atau foto berlisensi yang boleh dipakai) di folder
-ini dengan nama sesuai `id` destinasi:
+Status: **11 foto destinasi sudah terpasang** dan dipakai oleh kartu di bagian
+Destinasi. Nama berkas mengikuti `id` destinasi:
 
 ```
 public/foto/pulau_penyengat.jpg
@@ -19,14 +19,24 @@ public/foto/treasure_bay_bintan.jpg
 
 Format yang didukung: `.jpg`, `.jpeg`, `.png`, `.webp`, `.avif`.
 
-Setelah menambah foto, jalankan:
+## Mengganti atau menambah foto
 
-```bash
-python scripts/export_data.py
-```
+1. Letakkan foto dengan nama sesuai `id` destinasi di folder ini.
+2. Jalankan:
 
-Script akan menulis field `foto` di `src/data/destinations.json`. Bila foto
-belum ada, kartu destinasi otomatis memakai pola SVG, bukan gambar rusak.
+   ```bash
+   python scripts/export_data.py
+   ```
 
-Jangan menautkan gambar langsung dari internet. Pastikan hak pakai foto dan
-cantumkan kredit di laporan/video bila diperlukan.
+3. Script akan menulis field `foto` di `src/data/destinations.json`. Bila foto
+   belum ada, kartu destinasi otomatis memakai pola SVG, bukan gambar rusak.
+
+## Ketentuan foto
+
+- Orientasi landscape, ideal 16:9, minimal 1200 × 675 px.
+- Ukuran berkas ideal di bawah 300 KB.
+- Objek utama di tengah karena kartu memakai `object-cover`.
+- Gunakan foto milik sendiri atau foto berlisensi yang boleh dipakai.
+- Jangan menautkan gambar langsung dari internet.
+- **Kredit/sumber foto belum dicatat di repositori.** Lengkapi kredit di laporan
+  atau video sebelum publikasi bila foto berasal dari pihak ketiga.
