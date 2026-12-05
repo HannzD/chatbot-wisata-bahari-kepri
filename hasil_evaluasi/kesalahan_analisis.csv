@@ -1,0 +1,34 @@
+﻿konfigurasi,kalimat,label_sebenarnya,prediksi,metode,skor
+keyword_only,Sebutkan destnasi wisata bahari di Kepri,daftar_destinasi,fallback,fallback,0.0
+keyword_only,Beri saya infoormasi mengenai Lagoi Bay,info_destinasi,fallback,fallback,0.0
+keyword_only,Rekomendasi hotl di kawasan Lagoi Bay,penginapan,fallback,fallback,0.0
+keyword_only,Mengapa mangrov penting bagi ekosistem?,edukasi_mangrove,fallback,fallback,0.0
+keyword_only,Berapa harga tiket pesawat ke Batam?,fallback,tiket_jam_buka,keyword,0.3333
+keyword_only,Saya mau cari tempat nginep yang dekat pantai,penginapan,fallback,fallback,0.0
+keyword_only,Kapan musim ramai wisatawan ke Bintan?,waktu_terbaik,fallback,fallback,0.0
+keyword_only,Apakah bisa snorkeling di sana?,aktivitas,fallback,fallback,0.0
+keyword_only,Pulau Abang cocok buat snorkeling gak,aktivitas,rekomendasi_destinasi,keyword,0.2
+keyword_only,Pulau mana yang bagus buat lihat ikan nemo,rekomendasi_destinasi,lokasi,keyword,0.1429
+keyword_only,Bagaimana akses ke Pulau Benan,transportasi,fallback,fallback,0.0
+keyword_only,Bisa snorkeling di White Sands Island,aktivitas,fallback,fallback,0.0
+keyword_only,Pulau eksklusif buat honeymoon di mana,rekomendasi_destinasi,lokasi,keyword,0.2
+keyword_only,Ada waterpark di Bintan gak,rekomendasi_destinasi,fallback,fallback,0.0
+keyword_only,Pulau Benann recommended gak,rekomendasi_destinasi,fallback,fallback,0.0
+keyword_fuzzy,Berapa harga tiket pesawat ke Batam?,fallback,tiket_jam_buka,keyword,0.3333
+keyword_fuzzy,Saya mau cari tempat nginep yang dekat pantai,penginapan,fallback,fallback,0.0
+keyword_fuzzy,Kapan musim ramai wisatawan ke Bintan?,waktu_terbaik,fallback,fallback,0.0
+keyword_fuzzy,Apakah bisa snorkeling di sana?,aktivitas,rekomendasi_destinasi,fuzzy,0.8667
+keyword_fuzzy,Pulau Abang cocok buat snorkeling gak,aktivitas,rekomendasi_destinasi,keyword,0.2
+keyword_fuzzy,Pulau mana yang bagus buat lihat ikan nemo,rekomendasi_destinasi,lokasi,keyword,0.1429
+keyword_fuzzy,Bisa snorkeling di White Sands Island,aktivitas,rekomendasi_destinasi,fuzzy,0.8
+keyword_fuzzy,Pulau eksklusif buat honeymoon di mana,rekomendasi_destinasi,lokasi,keyword,0.2
+keyword_fuzzy,Ada waterpark di Bintan gak,rekomendasi_destinasi,fallback,fallback,0.0
+keyword_fuzzy,Pulau Benann recommended gak,rekomendasi_destinasi,penginapan,fuzzy,0.8148
+keyword_fuzzy_tfidf,Berapa harga tiket pesawat ke Batam?,fallback,tiket_jam_buka,keyword,0.3333
+keyword_fuzzy_tfidf,Apakah bisa snorkeling di sana?,aktivitas,rekomendasi_destinasi,fuzzy,0.8667
+keyword_fuzzy_tfidf,Pulau Abang cocok buat snorkeling gak,aktivitas,rekomendasi_destinasi,keyword,0.2
+keyword_fuzzy_tfidf,Pulau mana yang bagus buat lihat ikan nemo,rekomendasi_destinasi,lokasi,keyword,0.1429
+keyword_fuzzy_tfidf,Bisa snorkeling di White Sands Island,aktivitas,rekomendasi_destinasi,fuzzy,0.8
+keyword_fuzzy_tfidf,Pulau eksklusif buat honeymoon di mana,rekomendasi_destinasi,lokasi,keyword,0.2
+keyword_fuzzy_tfidf,Ada waterpark di Bintan gak,rekomendasi_destinasi,daftar_destinasi,tfidf,0.5219
+keyword_fuzzy_tfidf,Pulau Benann recommended gak,rekomendasi_destinasi,penginapan,fuzzy,0.8148

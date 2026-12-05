@@ -1,0 +1,310 @@
+﻿konfigurasi,kalimat,intent_benar,prediksi,metode,skor,benar
+keyword_only,"Halo, selamat pagi",sapaan,sapaan,keyword,0.6667,True
+keyword_only,Selamat malam admin,sapaan,sapaan,keyword,1.0,True
+keyword_only,Hai bot apa kabr,sapaan,sapaan,keyword,0.3333,True
+keyword_only,Permisi mau tnya dong,sapaan,sapaan,keyword,0.3333,True
+keyword_only,Halo kak,sapaan,sapaan,keyword,1.0,True
+keyword_only,Assalamualaikum wr wb,sapaan,sapaan,keyword,0.3333,True
+keyword_only,Wisata apa saja yang ada di Kepulauan Riau?,daftar_destinasi,daftar_destinasi,keyword,0.75,True
+keyword_only,Sebutkan destnasi wisata bahari di Kepri,daftar_destinasi,fallback,fallback,0.0,False
+keyword_only,Ada wisata apa aja di kepri,daftar_destinasi,daftar_destinasi,keyword,1.0,True
+keyword_only,List tmpat wisata dong,daftar_destinasi,daftar_destinasi,keyword,1.0,True
+keyword_only,Destinasi apa sj yang recommended di kepri,daftar_destinasi,daftar_destinasi,keyword,0.5,True
+keyword_only,Tempat wisata apa yang bisa dikunjungi di kepulauan riaau,daftar_destinasi,daftar_destinasi,keyword,0.6667,True
+keyword_only,Enaknya ke mana kalau saya suka snorkling?,rekomendasi_destinasi,rekomendasi_destinasi,keyword,0.5,True
+keyword_only,Rekomendasi destnasi untuk pencinta sejarah,rekomendasi_destinasi,rekomendasi_destinasi,keyword,0.5,True
+keyword_only,Kalau mau santai sama keluarga enaknya ke mana,rekomendasi_destinasi,rekomendasi_destinasi,keyword,0.375,True
+keyword_only,Rekomendasi wisata buat yang suka foto foto,rekomendasi_destinasi,rekomendasi_destinasi,keyword,0.3333,True
+keyword_only,"Saya ingin lihat mangrove, sebaiknya ke mana",rekomendasi_destinasi,rekomendasi_destinasi,keyword,0.6,True
+keyword_only,"Bosen di rumah, mending liburan ke mana ya",rekomendasi_destinasi,rekomendasi_destinasi,keyword,0.3333,True
+keyword_only,Ceritakan tentang Pulau Penyengat,info_destinasi,info_destinasi,keyword,0.3333,True
+keyword_only,Beri saya infoormasi mengenai Lagoi Bay,info_destinasi,fallback,fallback,0.0,False
+keyword_only,Info dong soal Jembatan Barelaang,info_destinasi,info_destinasi,keyword,0.25,True
+keyword_only,Jelasin tentang Pulau Ranoh,info_destinasi,info_destinasi,keyword,0.3333,True
+keyword_only,Tolong jelaskan destinasi Bintan Mangrove,info_destinasi,info_destinasi,keyword,0.5,True
+keyword_only,Cerita singkat Pantai Trikorra,info_destinasi,info_destinasi,keyword,0.5,True
+keyword_only,Di mana letak Pantai Trikora?,lokasi,lokasi,keyword,0.5,True
+keyword_only,Lokasi Pulau Penyengat di mana?,lokasi,lokasi,keyword,0.25,True
+keyword_only,Dmn sih Jembatan Barelaang,lokasi,lokasi,keyword,0.3333,True
+keyword_only,Posisi Lagoi Bay dimana ya,lokasi,lokasi,keyword,0.25,True
+keyword_only,Pulau Ranoh letaknya di mana,lokasi,lokasi,keyword,0.5,True
+keyword_only,Dimana Bintan Mangrove berada,lokasi,lokasi,keyword,0.3333,True
+keyword_only,Bagaimana cara menuju Pulau Penyengat?,transportasi,transportasi,keyword,0.4,True
+keyword_only,Trasportasi ke Pantai Trikora apa saja?,transportasi,transportasi,keyword,0.2,True
+keyword_only,Gmn cara ke penyengat,transportasi,transportasi,keyword,0.5,True
+keyword_only,Naik apa kalau mau ke Lagoi,transportasi,transportasi,keyword,0.3333,True
+keyword_only,Cara nyampe Barelang gimana,transportasi,transportasi,keyword,0.5,True
+keyword_only,Akses jalan ke Pulau Ranoh bagaimana?,transportasi,transportasi,keyword,0.3333,True
+keyword_only,Berapa harga tiket dan jam buka Pantai Trikora?,tiket_jam_buka,tiket_jam_buka,keyword,0.4286,True
+keyword_only,Jam operasional Lagoi Bay?,tiket_jam_buka,tiket_jam_buka,keyword,0.5,True
+keyword_only,Tiket masukny brp ya,tiket_jam_buka,tiket_jam_buka,keyword,0.6667,True
+keyword_only,Jam buka Pulau Penyengat kpn,tiket_jam_buka,tiket_jam_buka,keyword,0.4,True
+keyword_only,Htg tiket Barelaang,tiket_jam_buka,tiket_jam_buka,keyword,0.6667,True
+keyword_only,Berapa biaya masuk dan jam buka Bintan Mangrove,tiket_jam_buka,tiket_jam_buka,keyword,0.4286,True
+keyword_only,Aktivitas apa saja yang bisa dilakukan di Pantai Trikora?,aktivitas,aktivitas,keyword,0.4,True
+keyword_only,Bisa ngapain di Pulau Penyengt,aktivitas,aktivitas,keyword,0.3333,True
+keyword_only,Di Lagoi bisa ngapain aja,aktivitas,aktivitas,keyword,0.5,True
+keyword_only,Kegiatan seru di Pulau Ranoh apa,aktivitas,aktivitas,keyword,0.4,True
+keyword_only,Aktifitas wisata di Bintan Mangrove,aktivitas,aktivitas,keyword,0.5,True
+keyword_only,Barelang bisa buat kegiatan apa,aktivitas,aktivitas,keyword,0.5,True
+keyword_only,Kapan waktu terbaik berkunjung ke Lagoi Bay?,waktu_terbaik,waktu_terbaik,keyword,0.2857,True
+keyword_only,Bulan apa yang bagus untuk ke Pantai Trikora?,waktu_terbaik,waktu_terbaik,keyword,0.3333,True
+keyword_only,Kpn waktu bagus ke lgoi,waktu_terbaik,waktu_terbaik,keyword,0.6,True
+keyword_only,Musim terbaik ke Pulau Penyengat kapan,waktu_terbaik,waktu_terbaik,keyword,0.3333,True
+keyword_only,Waktu paling pas ke Barelang kpan ya,waktu_terbaik,waktu_terbaik,keyword,0.5,True
+keyword_only,Makanan khas apa yang ada di dekat Pantai Trikora?,kuliner,kuliner,keyword,0.3333,True
+keyword_only,Kuliner khas Tanjungpinang apa saja?,kuliner,kuliner,keyword,0.5,True
+keyword_only,Makanan khas dekat sana apa,kuliner,kuliner,keyword,0.4,True
+keyword_only,Rekomndasi kuliner di Batam dong,kuliner,kuliner,keyword,0.3333,True
+keyword_only,Oleh oleh makanan khas Bintan apa,kuliner,kuliner,keyword,0.5,True
+keyword_only,Apakah ada penginapan di dekat Pantai Trikora?,penginapan,penginapan,keyword,0.5,True
+keyword_only,Rekomendasi hotl di kawasan Lagoi Bay,penginapan,fallback,fallback,0.0,False
+keyword_only,Ada penginapan dekat situ gak,penginapan,penginapan,keyword,0.6667,True
+keyword_only,Hotel murah dekat Barelang dimana,penginapan,penginapan,keyword,0.4,True
+keyword_only,Penginapan di Pulau Ranoh ada,penginapan,penginapan,keyword,0.3333,True
+keyword_only,Mengapa mangrov penting bagi ekosistem?,edukasi_mangrove,fallback,fallback,0.0,False
+keyword_only,Apa manfaat hutan mangrove?,edukasi_mangrove,edukasi_mangrove,keyword,0.5,True
+keyword_only,Kenapa mangrove penting,edukasi_mangrove,edukasi_mangrove,keyword,1.0,True
+keyword_only,Jelaskan fungsi bakau bagi lingkungn,edukasi_mangrove,edukasi_mangrove,keyword,0.5,True
+keyword_only,Mangrove itu apa sih manfaatnya,edukasi_mangrove,edukasi_mangrove,keyword,0.6667,True
+keyword_only,Terima kasih atas infoormasinya,terima_kasih_pamit,terima_kasih_pamit,keyword,0.5,True
+keyword_only,Makasih banyak ya,terima_kasih_pamit,terima_kasih_pamit,keyword,1.0,True
+keyword_only,Thanks infonya,terima_kasih_pamit,terima_kasih_pamit,keyword,0.6667,True
+keyword_only,Sampai jumpa lagi,terima_kasih_pamit,terima_kasih_pamit,keyword,1.0,True
+keyword_only,"Oke makasih, pamit dul",terima_kasih_pamit,terima_kasih_pamit,keyword,0.6,True
+keyword_only,Siapa presiden Indonesia sekarang?,fallback,fallback,fallback,0.0,True
+keyword_only,Bagaimana cara membuat nasi goreng?,fallback,fallback,fallback,0.0,True
+keyword_only,Prakiraan cuaca besok bagaimana?,fallback,fallback,fallback,0.0,True
+keyword_only,Terangkan teori relativitas,fallback,fallback,fallback,0.0,True
+keyword_only,Berapa harga iPhone terbaru?,fallback,fallback,fallback,0.0,True
+keyword_only,Rekomendasi film horor terbaik,fallback,fallback,fallback,0.0,True
+keyword_only,Bagaimana cara mendaftar CPNS?,fallback,fallback,fallback,0.0,True
+keyword_only,Berapa harga tiket pesawat ke Batam?,fallback,tiket_jam_buka,keyword,0.3333,False
+keyword_only,Saya mau cari tempat nginep yang dekat pantai,penginapan,fallback,fallback,0.0,False
+keyword_only,Kapan musim ramai wisatawan ke Bintan?,waktu_terbaik,fallback,fallback,0.0,False
+keyword_only,Apakah bisa snorkeling di sana?,aktivitas,fallback,fallback,0.0,False
+keyword_only,Ceritakan tentang Pantai Melur,info_destinasi,info_destinasi,keyword,0.3333,True
+keyword_only,Pantai Melur di mana lokasinya,lokasi,lokasi,keyword,0.25,True
+keyword_only,Berapa tiket masuk Pantai Melur,tiket_jam_buka,tiket_jam_buka,keyword,0.4,True
+keyword_only,Aktivitas seru di Pantai Melur apa aja,aktivitas,aktivitas,keyword,0.4,True
+keyword_only,Info dong tentang Pulau Abang,info_destinasi,info_destinasi,keyword,0.3333,True
+keyword_only,Cara ke Pulau Abang gimana,transportasi,transportasi,keyword,0.4,True
+keyword_only,Pulau Abang cocok buat snorkeling gak,aktivitas,rekomendasi_destinasi,keyword,0.2,False
+keyword_only,Pulau mana yang bagus buat lihat ikan nemo,rekomendasi_destinasi,lokasi,keyword,0.1429,False
+keyword_only,Ceritakan Pulau Benan,info_destinasi,info_destinasi,keyword,0.3333,True
+keyword_only,Bagaimana akses ke Pulau Benan,transportasi,fallback,fallback,0.0,False
+keyword_only,Penginapan di Pulau Benan ada apa saja,penginapan,penginapan,keyword,0.25,True
+keyword_only,Info tentang White Sands Island,info_destinasi,info_destinasi,keyword,0.25,True
+keyword_only,Bisa snorkeling di White Sands Island,aktivitas,fallback,fallback,0.0,False
+keyword_only,Pulau eksklusif buat honeymoon di mana,rekomendasi_destinasi,lokasi,keyword,0.2,False
+keyword_only,Jelaskan tentang Treasure Bay Bintan,info_destinasi,info_destinasi,keyword,0.25,True
+keyword_only,Berapa harga tiket Treasure Bay,tiket_jam_buka,tiket_jam_buka,keyword,0.4,True
+keyword_only,Ada waterpark di Bintan gak,rekomendasi_destinasi,fallback,fallback,0.0,False
+keyword_only,Treasure Bay Bintn dimana,lokasi,lokasi,keyword,0.25,True
+keyword_only,Pulau Benann recommended gak,rekomendasi_destinasi,fallback,fallback,0.0,False
+keyword_fuzzy,"Halo, selamat pagi",sapaan,sapaan,keyword,0.6667,True
+keyword_fuzzy,Selamat malam admin,sapaan,sapaan,keyword,1.0,True
+keyword_fuzzy,Hai bot apa kabr,sapaan,sapaan,keyword,0.3333,True
+keyword_fuzzy,Permisi mau tnya dong,sapaan,sapaan,keyword,0.3333,True
+keyword_fuzzy,Halo kak,sapaan,sapaan,keyword,1.0,True
+keyword_fuzzy,Assalamualaikum wr wb,sapaan,sapaan,keyword,0.3333,True
+keyword_fuzzy,Wisata apa saja yang ada di Kepulauan Riau?,daftar_destinasi,daftar_destinasi,keyword,0.75,True
+keyword_fuzzy,Sebutkan destnasi wisata bahari di Kepri,daftar_destinasi,daftar_destinasi,fuzzy,0.9853,True
+keyword_fuzzy,Ada wisata apa aja di kepri,daftar_destinasi,daftar_destinasi,keyword,1.0,True
+keyword_fuzzy,List tmpat wisata dong,daftar_destinasi,daftar_destinasi,keyword,1.0,True
+keyword_fuzzy,Destinasi apa sj yang recommended di kepri,daftar_destinasi,daftar_destinasi,keyword,0.5,True
+keyword_fuzzy,Tempat wisata apa yang bisa dikunjungi di kepulauan riaau,daftar_destinasi,daftar_destinasi,keyword,0.6667,True
+keyword_fuzzy,Enaknya ke mana kalau saya suka snorkling?,rekomendasi_destinasi,rekomendasi_destinasi,keyword,0.5,True
+keyword_fuzzy,Rekomendasi destnasi untuk pencinta sejarah,rekomendasi_destinasi,rekomendasi_destinasi,keyword,0.5,True
+keyword_fuzzy,Kalau mau santai sama keluarga enaknya ke mana,rekomendasi_destinasi,rekomendasi_destinasi,keyword,0.375,True
+keyword_fuzzy,Rekomendasi wisata buat yang suka foto foto,rekomendasi_destinasi,rekomendasi_destinasi,keyword,0.3333,True
+keyword_fuzzy,"Saya ingin lihat mangrove, sebaiknya ke mana",rekomendasi_destinasi,rekomendasi_destinasi,keyword,0.6,True
+keyword_fuzzy,"Bosen di rumah, mending liburan ke mana ya",rekomendasi_destinasi,rekomendasi_destinasi,keyword,0.3333,True
+keyword_fuzzy,Ceritakan tentang Pulau Penyengat,info_destinasi,info_destinasi,keyword,0.3333,True
+keyword_fuzzy,Beri saya infoormasi mengenai Lagoi Bay,info_destinasi,info_destinasi,fuzzy,0.9737,True
+keyword_fuzzy,Info dong soal Jembatan Barelaang,info_destinasi,info_destinasi,keyword,0.25,True
+keyword_fuzzy,Jelasin tentang Pulau Ranoh,info_destinasi,info_destinasi,keyword,0.3333,True
+keyword_fuzzy,Tolong jelaskan destinasi Bintan Mangrove,info_destinasi,info_destinasi,keyword,0.5,True
+keyword_fuzzy,Cerita singkat Pantai Trikorra,info_destinasi,info_destinasi,keyword,0.5,True
+keyword_fuzzy,Di mana letak Pantai Trikora?,lokasi,lokasi,keyword,0.5,True
+keyword_fuzzy,Lokasi Pulau Penyengat di mana?,lokasi,lokasi,keyword,0.25,True
+keyword_fuzzy,Dmn sih Jembatan Barelaang,lokasi,lokasi,keyword,0.3333,True
+keyword_fuzzy,Posisi Lagoi Bay dimana ya,lokasi,lokasi,keyword,0.25,True
+keyword_fuzzy,Pulau Ranoh letaknya di mana,lokasi,lokasi,keyword,0.5,True
+keyword_fuzzy,Dimana Bintan Mangrove berada,lokasi,lokasi,keyword,0.3333,True
+keyword_fuzzy,Bagaimana cara menuju Pulau Penyengat?,transportasi,transportasi,keyword,0.4,True
+keyword_fuzzy,Trasportasi ke Pantai Trikora apa saja?,transportasi,transportasi,keyword,0.2,True
+keyword_fuzzy,Gmn cara ke penyengat,transportasi,transportasi,keyword,0.5,True
+keyword_fuzzy,Naik apa kalau mau ke Lagoi,transportasi,transportasi,keyword,0.3333,True
+keyword_fuzzy,Cara nyampe Barelang gimana,transportasi,transportasi,keyword,0.5,True
+keyword_fuzzy,Akses jalan ke Pulau Ranoh bagaimana?,transportasi,transportasi,keyword,0.3333,True
+keyword_fuzzy,Berapa harga tiket dan jam buka Pantai Trikora?,tiket_jam_buka,tiket_jam_buka,keyword,0.4286,True
+keyword_fuzzy,Jam operasional Lagoi Bay?,tiket_jam_buka,tiket_jam_buka,keyword,0.5,True
+keyword_fuzzy,Tiket masukny brp ya,tiket_jam_buka,tiket_jam_buka,keyword,0.6667,True
+keyword_fuzzy,Jam buka Pulau Penyengat kpn,tiket_jam_buka,tiket_jam_buka,keyword,0.4,True
+keyword_fuzzy,Htg tiket Barelaang,tiket_jam_buka,tiket_jam_buka,keyword,0.6667,True
+keyword_fuzzy,Berapa biaya masuk dan jam buka Bintan Mangrove,tiket_jam_buka,tiket_jam_buka,keyword,0.4286,True
+keyword_fuzzy,Aktivitas apa saja yang bisa dilakukan di Pantai Trikora?,aktivitas,aktivitas,keyword,0.4,True
+keyword_fuzzy,Bisa ngapain di Pulau Penyengt,aktivitas,aktivitas,keyword,0.3333,True
+keyword_fuzzy,Di Lagoi bisa ngapain aja,aktivitas,aktivitas,keyword,0.5,True
+keyword_fuzzy,Kegiatan seru di Pulau Ranoh apa,aktivitas,aktivitas,keyword,0.4,True
+keyword_fuzzy,Aktifitas wisata di Bintan Mangrove,aktivitas,aktivitas,keyword,0.5,True
+keyword_fuzzy,Barelang bisa buat kegiatan apa,aktivitas,aktivitas,keyword,0.5,True
+keyword_fuzzy,Kapan waktu terbaik berkunjung ke Lagoi Bay?,waktu_terbaik,waktu_terbaik,keyword,0.2857,True
+keyword_fuzzy,Bulan apa yang bagus untuk ke Pantai Trikora?,waktu_terbaik,waktu_terbaik,keyword,0.3333,True
+keyword_fuzzy,Kpn waktu bagus ke lgoi,waktu_terbaik,waktu_terbaik,keyword,0.6,True
+keyword_fuzzy,Musim terbaik ke Pulau Penyengat kapan,waktu_terbaik,waktu_terbaik,keyword,0.3333,True
+keyword_fuzzy,Waktu paling pas ke Barelang kpan ya,waktu_terbaik,waktu_terbaik,keyword,0.5,True
+keyword_fuzzy,Makanan khas apa yang ada di dekat Pantai Trikora?,kuliner,kuliner,keyword,0.3333,True
+keyword_fuzzy,Kuliner khas Tanjungpinang apa saja?,kuliner,kuliner,keyword,0.5,True
+keyword_fuzzy,Makanan khas dekat sana apa,kuliner,kuliner,keyword,0.4,True
+keyword_fuzzy,Rekomndasi kuliner di Batam dong,kuliner,kuliner,keyword,0.3333,True
+keyword_fuzzy,Oleh oleh makanan khas Bintan apa,kuliner,kuliner,keyword,0.5,True
+keyword_fuzzy,Apakah ada penginapan di dekat Pantai Trikora?,penginapan,penginapan,keyword,0.5,True
+keyword_fuzzy,Rekomendasi hotl di kawasan Lagoi Bay,penginapan,penginapan,fuzzy,0.9444,True
+keyword_fuzzy,Ada penginapan dekat situ gak,penginapan,penginapan,keyword,0.6667,True
+keyword_fuzzy,Hotel murah dekat Barelang dimana,penginapan,penginapan,keyword,0.4,True
+keyword_fuzzy,Penginapan di Pulau Ranoh ada,penginapan,penginapan,keyword,0.3333,True
+keyword_fuzzy,Mengapa mangrov penting bagi ekosistem?,edukasi_mangrove,edukasi_mangrove,fuzzy,0.9667,True
+keyword_fuzzy,Apa manfaat hutan mangrove?,edukasi_mangrove,edukasi_mangrove,keyword,0.5,True
+keyword_fuzzy,Kenapa mangrove penting,edukasi_mangrove,edukasi_mangrove,keyword,1.0,True
+keyword_fuzzy,Jelaskan fungsi bakau bagi lingkungn,edukasi_mangrove,edukasi_mangrove,keyword,0.5,True
+keyword_fuzzy,Mangrove itu apa sih manfaatnya,edukasi_mangrove,edukasi_mangrove,keyword,0.6667,True
+keyword_fuzzy,Terima kasih atas infoormasinya,terima_kasih_pamit,terima_kasih_pamit,keyword,0.5,True
+keyword_fuzzy,Makasih banyak ya,terima_kasih_pamit,terima_kasih_pamit,keyword,1.0,True
+keyword_fuzzy,Thanks infonya,terima_kasih_pamit,terima_kasih_pamit,keyword,0.6667,True
+keyword_fuzzy,Sampai jumpa lagi,terima_kasih_pamit,terima_kasih_pamit,keyword,1.0,True
+keyword_fuzzy,"Oke makasih, pamit dul",terima_kasih_pamit,terima_kasih_pamit,keyword,0.6,True
+keyword_fuzzy,Siapa presiden Indonesia sekarang?,fallback,fallback,fallback,0.0,True
+keyword_fuzzy,Bagaimana cara membuat nasi goreng?,fallback,fallback,fuzzy,1.0,True
+keyword_fuzzy,Prakiraan cuaca besok bagaimana?,fallback,fallback,fuzzy,1.0,True
+keyword_fuzzy,Terangkan teori relativitas,fallback,fallback,fallback,0.0,True
+keyword_fuzzy,Berapa harga iPhone terbaru?,fallback,fallback,fuzzy,0.8696,True
+keyword_fuzzy,Rekomendasi film horor terbaik,fallback,fallback,fuzzy,1.0,True
+keyword_fuzzy,Bagaimana cara mendaftar CPNS?,fallback,fallback,fuzzy,1.0,True
+keyword_fuzzy,Berapa harga tiket pesawat ke Batam?,fallback,tiket_jam_buka,keyword,0.3333,False
+keyword_fuzzy,Saya mau cari tempat nginep yang dekat pantai,penginapan,fallback,fallback,0.0,False
+keyword_fuzzy,Kapan musim ramai wisatawan ke Bintan?,waktu_terbaik,fallback,fallback,0.0,False
+keyword_fuzzy,Apakah bisa snorkeling di sana?,aktivitas,rekomendasi_destinasi,fuzzy,0.8667,False
+keyword_fuzzy,Ceritakan tentang Pantai Melur,info_destinasi,info_destinasi,keyword,0.3333,True
+keyword_fuzzy,Pantai Melur di mana lokasinya,lokasi,lokasi,keyword,0.25,True
+keyword_fuzzy,Berapa tiket masuk Pantai Melur,tiket_jam_buka,tiket_jam_buka,keyword,0.4,True
+keyword_fuzzy,Aktivitas seru di Pantai Melur apa aja,aktivitas,aktivitas,keyword,0.4,True
+keyword_fuzzy,Info dong tentang Pulau Abang,info_destinasi,info_destinasi,keyword,0.3333,True
+keyword_fuzzy,Cara ke Pulau Abang gimana,transportasi,transportasi,keyword,0.4,True
+keyword_fuzzy,Pulau Abang cocok buat snorkeling gak,aktivitas,rekomendasi_destinasi,keyword,0.2,False
+keyword_fuzzy,Pulau mana yang bagus buat lihat ikan nemo,rekomendasi_destinasi,lokasi,keyword,0.1429,False
+keyword_fuzzy,Ceritakan Pulau Benan,info_destinasi,info_destinasi,keyword,0.3333,True
+keyword_fuzzy,Bagaimana akses ke Pulau Benan,transportasi,transportasi,fuzzy,0.7826,True
+keyword_fuzzy,Penginapan di Pulau Benan ada apa saja,penginapan,penginapan,keyword,0.25,True
+keyword_fuzzy,Info tentang White Sands Island,info_destinasi,info_destinasi,keyword,0.25,True
+keyword_fuzzy,Bisa snorkeling di White Sands Island,aktivitas,rekomendasi_destinasi,fuzzy,0.8,False
+keyword_fuzzy,Pulau eksklusif buat honeymoon di mana,rekomendasi_destinasi,lokasi,keyword,0.2,False
+keyword_fuzzy,Jelaskan tentang Treasure Bay Bintan,info_destinasi,info_destinasi,keyword,0.25,True
+keyword_fuzzy,Berapa harga tiket Treasure Bay,tiket_jam_buka,tiket_jam_buka,keyword,0.4,True
+keyword_fuzzy,Ada waterpark di Bintan gak,rekomendasi_destinasi,fallback,fallback,0.0,False
+keyword_fuzzy,Treasure Bay Bintn dimana,lokasi,lokasi,keyword,0.25,True
+keyword_fuzzy,Pulau Benann recommended gak,rekomendasi_destinasi,penginapan,fuzzy,0.8148,False
+keyword_fuzzy_tfidf,"Halo, selamat pagi",sapaan,sapaan,keyword,0.6667,True
+keyword_fuzzy_tfidf,Selamat malam admin,sapaan,sapaan,keyword,1.0,True
+keyword_fuzzy_tfidf,Hai bot apa kabr,sapaan,sapaan,keyword,0.3333,True
+keyword_fuzzy_tfidf,Permisi mau tnya dong,sapaan,sapaan,keyword,0.3333,True
+keyword_fuzzy_tfidf,Halo kak,sapaan,sapaan,keyword,1.0,True
+keyword_fuzzy_tfidf,Assalamualaikum wr wb,sapaan,sapaan,keyword,0.3333,True
+keyword_fuzzy_tfidf,Wisata apa saja yang ada di Kepulauan Riau?,daftar_destinasi,daftar_destinasi,keyword,0.75,True
+keyword_fuzzy_tfidf,Sebutkan destnasi wisata bahari di Kepri,daftar_destinasi,daftar_destinasi,fuzzy,0.9853,True
+keyword_fuzzy_tfidf,Ada wisata apa aja di kepri,daftar_destinasi,daftar_destinasi,keyword,1.0,True
+keyword_fuzzy_tfidf,List tmpat wisata dong,daftar_destinasi,daftar_destinasi,keyword,1.0,True
+keyword_fuzzy_tfidf,Destinasi apa sj yang recommended di kepri,daftar_destinasi,daftar_destinasi,keyword,0.5,True
+keyword_fuzzy_tfidf,Tempat wisata apa yang bisa dikunjungi di kepulauan riaau,daftar_destinasi,daftar_destinasi,keyword,0.6667,True
+keyword_fuzzy_tfidf,Enaknya ke mana kalau saya suka snorkling?,rekomendasi_destinasi,rekomendasi_destinasi,keyword,0.5,True
+keyword_fuzzy_tfidf,Rekomendasi destnasi untuk pencinta sejarah,rekomendasi_destinasi,rekomendasi_destinasi,keyword,0.5,True
+keyword_fuzzy_tfidf,Kalau mau santai sama keluarga enaknya ke mana,rekomendasi_destinasi,rekomendasi_destinasi,keyword,0.375,True
+keyword_fuzzy_tfidf,Rekomendasi wisata buat yang suka foto foto,rekomendasi_destinasi,rekomendasi_destinasi,keyword,0.3333,True
+keyword_fuzzy_tfidf,"Saya ingin lihat mangrove, sebaiknya ke mana",rekomendasi_destinasi,rekomendasi_destinasi,keyword,0.6,True
+keyword_fuzzy_tfidf,"Bosen di rumah, mending liburan ke mana ya",rekomendasi_destinasi,rekomendasi_destinasi,keyword,0.3333,True
+keyword_fuzzy_tfidf,Ceritakan tentang Pulau Penyengat,info_destinasi,info_destinasi,keyword,0.3333,True
+keyword_fuzzy_tfidf,Beri saya infoormasi mengenai Lagoi Bay,info_destinasi,info_destinasi,fuzzy,0.9737,True
+keyword_fuzzy_tfidf,Info dong soal Jembatan Barelaang,info_destinasi,info_destinasi,keyword,0.25,True
+keyword_fuzzy_tfidf,Jelasin tentang Pulau Ranoh,info_destinasi,info_destinasi,keyword,0.3333,True
+keyword_fuzzy_tfidf,Tolong jelaskan destinasi Bintan Mangrove,info_destinasi,info_destinasi,keyword,0.5,True
+keyword_fuzzy_tfidf,Cerita singkat Pantai Trikorra,info_destinasi,info_destinasi,keyword,0.5,True
+keyword_fuzzy_tfidf,Di mana letak Pantai Trikora?,lokasi,lokasi,keyword,0.5,True
+keyword_fuzzy_tfidf,Lokasi Pulau Penyengat di mana?,lokasi,lokasi,keyword,0.25,True
+keyword_fuzzy_tfidf,Dmn sih Jembatan Barelaang,lokasi,lokasi,keyword,0.3333,True
+keyword_fuzzy_tfidf,Posisi Lagoi Bay dimana ya,lokasi,lokasi,keyword,0.25,True
+keyword_fuzzy_tfidf,Pulau Ranoh letaknya di mana,lokasi,lokasi,keyword,0.5,True
+keyword_fuzzy_tfidf,Dimana Bintan Mangrove berada,lokasi,lokasi,keyword,0.3333,True
+keyword_fuzzy_tfidf,Bagaimana cara menuju Pulau Penyengat?,transportasi,transportasi,keyword,0.4,True
+keyword_fuzzy_tfidf,Trasportasi ke Pantai Trikora apa saja?,transportasi,transportasi,keyword,0.2,True
+keyword_fuzzy_tfidf,Gmn cara ke penyengat,transportasi,transportasi,keyword,0.5,True
+keyword_fuzzy_tfidf,Naik apa kalau mau ke Lagoi,transportasi,transportasi,keyword,0.3333,True
+keyword_fuzzy_tfidf,Cara nyampe Barelang gimana,transportasi,transportasi,keyword,0.5,True
+keyword_fuzzy_tfidf,Akses jalan ke Pulau Ranoh bagaimana?,transportasi,transportasi,keyword,0.3333,True
+keyword_fuzzy_tfidf,Berapa harga tiket dan jam buka Pantai Trikora?,tiket_jam_buka,tiket_jam_buka,keyword,0.4286,True
+keyword_fuzzy_tfidf,Jam operasional Lagoi Bay?,tiket_jam_buka,tiket_jam_buka,keyword,0.5,True
+keyword_fuzzy_tfidf,Tiket masukny brp ya,tiket_jam_buka,tiket_jam_buka,keyword,0.6667,True
+keyword_fuzzy_tfidf,Jam buka Pulau Penyengat kpn,tiket_jam_buka,tiket_jam_buka,keyword,0.4,True
+keyword_fuzzy_tfidf,Htg tiket Barelaang,tiket_jam_buka,tiket_jam_buka,keyword,0.6667,True
+keyword_fuzzy_tfidf,Berapa biaya masuk dan jam buka Bintan Mangrove,tiket_jam_buka,tiket_jam_buka,keyword,0.4286,True
+keyword_fuzzy_tfidf,Aktivitas apa saja yang bisa dilakukan di Pantai Trikora?,aktivitas,aktivitas,keyword,0.4,True
+keyword_fuzzy_tfidf,Bisa ngapain di Pulau Penyengt,aktivitas,aktivitas,keyword,0.3333,True
+keyword_fuzzy_tfidf,Di Lagoi bisa ngapain aja,aktivitas,aktivitas,keyword,0.5,True
+keyword_fuzzy_tfidf,Kegiatan seru di Pulau Ranoh apa,aktivitas,aktivitas,keyword,0.4,True
+keyword_fuzzy_tfidf,Aktifitas wisata di Bintan Mangrove,aktivitas,aktivitas,keyword,0.5,True
+keyword_fuzzy_tfidf,Barelang bisa buat kegiatan apa,aktivitas,aktivitas,keyword,0.5,True
+keyword_fuzzy_tfidf,Kapan waktu terbaik berkunjung ke Lagoi Bay?,waktu_terbaik,waktu_terbaik,keyword,0.2857,True
+keyword_fuzzy_tfidf,Bulan apa yang bagus untuk ke Pantai Trikora?,waktu_terbaik,waktu_terbaik,keyword,0.3333,True
+keyword_fuzzy_tfidf,Kpn waktu bagus ke lgoi,waktu_terbaik,waktu_terbaik,keyword,0.6,True
+keyword_fuzzy_tfidf,Musim terbaik ke Pulau Penyengat kapan,waktu_terbaik,waktu_terbaik,keyword,0.3333,True
+keyword_fuzzy_tfidf,Waktu paling pas ke Barelang kpan ya,waktu_terbaik,waktu_terbaik,keyword,0.5,True
+keyword_fuzzy_tfidf,Makanan khas apa yang ada di dekat Pantai Trikora?,kuliner,kuliner,keyword,0.3333,True
+keyword_fuzzy_tfidf,Kuliner khas Tanjungpinang apa saja?,kuliner,kuliner,keyword,0.5,True
+keyword_fuzzy_tfidf,Makanan khas dekat sana apa,kuliner,kuliner,keyword,0.4,True
+keyword_fuzzy_tfidf,Rekomndasi kuliner di Batam dong,kuliner,kuliner,keyword,0.3333,True
+keyword_fuzzy_tfidf,Oleh oleh makanan khas Bintan apa,kuliner,kuliner,keyword,0.5,True
+keyword_fuzzy_tfidf,Apakah ada penginapan di dekat Pantai Trikora?,penginapan,penginapan,keyword,0.5,True
+keyword_fuzzy_tfidf,Rekomendasi hotl di kawasan Lagoi Bay,penginapan,penginapan,fuzzy,0.9444,True
+keyword_fuzzy_tfidf,Ada penginapan dekat situ gak,penginapan,penginapan,keyword,0.6667,True
+keyword_fuzzy_tfidf,Hotel murah dekat Barelang dimana,penginapan,penginapan,keyword,0.4,True
+keyword_fuzzy_tfidf,Penginapan di Pulau Ranoh ada,penginapan,penginapan,keyword,0.3333,True
+keyword_fuzzy_tfidf,Mengapa mangrov penting bagi ekosistem?,edukasi_mangrove,edukasi_mangrove,fuzzy,0.9667,True
+keyword_fuzzy_tfidf,Apa manfaat hutan mangrove?,edukasi_mangrove,edukasi_mangrove,keyword,0.5,True
+keyword_fuzzy_tfidf,Kenapa mangrove penting,edukasi_mangrove,edukasi_mangrove,keyword,1.0,True
+keyword_fuzzy_tfidf,Jelaskan fungsi bakau bagi lingkungn,edukasi_mangrove,edukasi_mangrove,keyword,0.5,True
+keyword_fuzzy_tfidf,Mangrove itu apa sih manfaatnya,edukasi_mangrove,edukasi_mangrove,keyword,0.6667,True
+keyword_fuzzy_tfidf,Terima kasih atas infoormasinya,terima_kasih_pamit,terima_kasih_pamit,keyword,0.5,True
+keyword_fuzzy_tfidf,Makasih banyak ya,terima_kasih_pamit,terima_kasih_pamit,keyword,1.0,True
+keyword_fuzzy_tfidf,Thanks infonya,terima_kasih_pamit,terima_kasih_pamit,keyword,0.6667,True
+keyword_fuzzy_tfidf,Sampai jumpa lagi,terima_kasih_pamit,terima_kasih_pamit,keyword,1.0,True
+keyword_fuzzy_tfidf,"Oke makasih, pamit dul",terima_kasih_pamit,terima_kasih_pamit,keyword,0.6,True
+keyword_fuzzy_tfidf,Siapa presiden Indonesia sekarang?,fallback,fallback,fallback,0.0,True
+keyword_fuzzy_tfidf,Bagaimana cara membuat nasi goreng?,fallback,fallback,fuzzy,1.0,True
+keyword_fuzzy_tfidf,Prakiraan cuaca besok bagaimana?,fallback,fallback,fuzzy,1.0,True
+keyword_fuzzy_tfidf,Terangkan teori relativitas,fallback,fallback,fallback,0.0,True
+keyword_fuzzy_tfidf,Berapa harga iPhone terbaru?,fallback,fallback,fuzzy,0.8696,True
+keyword_fuzzy_tfidf,Rekomendasi film horor terbaik,fallback,fallback,fuzzy,1.0,True
+keyword_fuzzy_tfidf,Bagaimana cara mendaftar CPNS?,fallback,fallback,fuzzy,1.0,True
+keyword_fuzzy_tfidf,Berapa harga tiket pesawat ke Batam?,fallback,tiket_jam_buka,keyword,0.3333,False
+keyword_fuzzy_tfidf,Saya mau cari tempat nginep yang dekat pantai,penginapan,penginapan,tfidf,0.3742,True
+keyword_fuzzy_tfidf,Kapan musim ramai wisatawan ke Bintan?,waktu_terbaik,waktu_terbaik,tfidf,0.3764,True
+keyword_fuzzy_tfidf,Apakah bisa snorkeling di sana?,aktivitas,rekomendasi_destinasi,fuzzy,0.8667,False
+keyword_fuzzy_tfidf,Ceritakan tentang Pantai Melur,info_destinasi,info_destinasi,keyword,0.3333,True
+keyword_fuzzy_tfidf,Pantai Melur di mana lokasinya,lokasi,lokasi,keyword,0.25,True
+keyword_fuzzy_tfidf,Berapa tiket masuk Pantai Melur,tiket_jam_buka,tiket_jam_buka,keyword,0.4,True
+keyword_fuzzy_tfidf,Aktivitas seru di Pantai Melur apa aja,aktivitas,aktivitas,keyword,0.4,True
+keyword_fuzzy_tfidf,Info dong tentang Pulau Abang,info_destinasi,info_destinasi,keyword,0.3333,True
+keyword_fuzzy_tfidf,Cara ke Pulau Abang gimana,transportasi,transportasi,keyword,0.4,True
+keyword_fuzzy_tfidf,Pulau Abang cocok buat snorkeling gak,aktivitas,rekomendasi_destinasi,keyword,0.2,False
+keyword_fuzzy_tfidf,Pulau mana yang bagus buat lihat ikan nemo,rekomendasi_destinasi,lokasi,keyword,0.1429,False
+keyword_fuzzy_tfidf,Ceritakan Pulau Benan,info_destinasi,info_destinasi,keyword,0.3333,True
+keyword_fuzzy_tfidf,Bagaimana akses ke Pulau Benan,transportasi,transportasi,fuzzy,0.7826,True
+keyword_fuzzy_tfidf,Penginapan di Pulau Benan ada apa saja,penginapan,penginapan,keyword,0.25,True
+keyword_fuzzy_tfidf,Info tentang White Sands Island,info_destinasi,info_destinasi,keyword,0.25,True
+keyword_fuzzy_tfidf,Bisa snorkeling di White Sands Island,aktivitas,rekomendasi_destinasi,fuzzy,0.8,False
+keyword_fuzzy_tfidf,Pulau eksklusif buat honeymoon di mana,rekomendasi_destinasi,lokasi,keyword,0.2,False
+keyword_fuzzy_tfidf,Jelaskan tentang Treasure Bay Bintan,info_destinasi,info_destinasi,keyword,0.25,True
+keyword_fuzzy_tfidf,Berapa harga tiket Treasure Bay,tiket_jam_buka,tiket_jam_buka,keyword,0.4,True
+keyword_fuzzy_tfidf,Ada waterpark di Bintan gak,rekomendasi_destinasi,daftar_destinasi,tfidf,0.5219,False
+keyword_fuzzy_tfidf,Treasure Bay Bintn dimana,lokasi,lokasi,keyword,0.25,True
+keyword_fuzzy_tfidf,Pulau Benann recommended gak,rekomendasi_destinasi,penginapan,fuzzy,0.8148,False

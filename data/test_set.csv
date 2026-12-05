@@ -1,0 +1,104 @@
+kalimat,intent_benar
+"Halo, selamat pagi",sapaan
+"Selamat malam admin",sapaan
+"Hai bot apa kabr",sapaan
+"Permisi mau tnya dong",sapaan
+"Halo kak",sapaan
+"Assalamualaikum wr wb",sapaan
+"Wisata apa saja yang ada di Kepulauan Riau?",daftar_destinasi
+"Sebutkan destnasi wisata bahari di Kepri",daftar_destinasi
+"Ada wisata apa aja di kepri",daftar_destinasi
+"List tmpat wisata dong",daftar_destinasi
+"Destinasi apa sj yang recommended di kepri",daftar_destinasi
+"Tempat wisata apa yang bisa dikunjungi di kepulauan riaau",daftar_destinasi
+"Enaknya ke mana kalau saya suka snorkling?",rekomendasi_destinasi
+"Rekomendasi destnasi untuk pencinta sejarah",rekomendasi_destinasi
+"Kalau mau santai sama keluarga enaknya ke mana",rekomendasi_destinasi
+"Rekomendasi wisata buat yang suka foto foto",rekomendasi_destinasi
+"Saya ingin lihat mangrove, sebaiknya ke mana",rekomendasi_destinasi
+"Bosen di rumah, mending liburan ke mana ya",rekomendasi_destinasi
+"Ceritakan tentang Pulau Penyengat",info_destinasi
+"Beri saya infoormasi mengenai Lagoi Bay",info_destinasi
+"Info dong soal Jembatan Barelaang",info_destinasi
+"Jelasin tentang Pulau Ranoh",info_destinasi
+"Tolong jelaskan destinasi Bintan Mangrove",info_destinasi
+"Cerita singkat Pantai Trikorra",info_destinasi
+"Di mana letak Pantai Trikora?",lokasi
+"Lokasi Pulau Penyengat di mana?",lokasi
+"Dmn sih Jembatan Barelaang",lokasi
+"Posisi Lagoi Bay dimana ya",lokasi
+"Pulau Ranoh letaknya di mana",lokasi
+"Dimana Bintan Mangrove berada",lokasi
+"Bagaimana cara menuju Pulau Penyengat?",transportasi
+"Trasportasi ke Pantai Trikora apa saja?",transportasi
+"Gmn cara ke penyengat",transportasi
+"Naik apa kalau mau ke Lagoi",transportasi
+"Cara nyampe Barelang gimana",transportasi
+"Akses jalan ke Pulau Ranoh bagaimana?",transportasi
+"Berapa harga tiket dan jam buka Pantai Trikora?",tiket_jam_buka
+"Jam operasional Lagoi Bay?",tiket_jam_buka
+"Tiket masukny brp ya",tiket_jam_buka
+"Jam buka Pulau Penyengat kpn",tiket_jam_buka
+"Htg tiket Barelaang",tiket_jam_buka
+"Berapa biaya masuk dan jam buka Bintan Mangrove",tiket_jam_buka
+"Aktivitas apa saja yang bisa dilakukan di Pantai Trikora?",aktivitas
+"Bisa ngapain di Pulau Penyengt",aktivitas
+"Di Lagoi bisa ngapain aja",aktivitas
+"Kegiatan seru di Pulau Ranoh apa",aktivitas
+"Aktifitas wisata di Bintan Mangrove",aktivitas
+"Barelang bisa buat kegiatan apa",aktivitas
+"Kapan waktu terbaik berkunjung ke Lagoi Bay?",waktu_terbaik
+"Bulan apa yang bagus untuk ke Pantai Trikora?",waktu_terbaik
+"Kpn waktu bagus ke lgoi",waktu_terbaik
+"Musim terbaik ke Pulau Penyengat kapan",waktu_terbaik
+"Waktu paling pas ke Barelang kpan ya",waktu_terbaik
+"Makanan khas apa yang ada di dekat Pantai Trikora?",kuliner
+"Kuliner khas Tanjungpinang apa saja?",kuliner
+"Makanan khas dekat sana apa",kuliner
+"Rekomndasi kuliner di Batam dong",kuliner
+"Oleh oleh makanan khas Bintan apa",kuliner
+"Apakah ada penginapan di dekat Pantai Trikora?",penginapan
+"Rekomendasi hotl di kawasan Lagoi Bay",penginapan
+"Ada penginapan dekat situ gak",penginapan
+"Hotel murah dekat Barelang dimana",penginapan
+"Penginapan di Pulau Ranoh ada",penginapan
+"Mengapa mangrov penting bagi ekosistem?",edukasi_mangrove
+"Apa manfaat hutan mangrove?",edukasi_mangrove
+"Kenapa mangrove penting",edukasi_mangrove
+"Jelaskan fungsi bakau bagi lingkungn",edukasi_mangrove
+"Mangrove itu apa sih manfaatnya",edukasi_mangrove
+"Terima kasih atas infoormasinya",terima_kasih_pamit
+"Makasih banyak ya",terima_kasih_pamit
+"Thanks infonya",terima_kasih_pamit
+"Sampai jumpa lagi",terima_kasih_pamit
+"Oke makasih, pamit dul",terima_kasih_pamit
+"Siapa presiden Indonesia sekarang?",fallback
+"Bagaimana cara membuat nasi goreng?",fallback
+"Prakiraan cuaca besok bagaimana?",fallback
+"Terangkan teori relativitas",fallback
+"Berapa harga iPhone terbaru?",fallback
+"Rekomendasi film horor terbaik",fallback
+"Bagaimana cara mendaftar CPNS?",fallback
+"Berapa harga tiket pesawat ke Batam?",fallback
+"Saya mau cari tempat nginep yang dekat pantai",penginapan
+"Kapan musim ramai wisatawan ke Bintan?",waktu_terbaik
+"Apakah bisa snorkeling di sana?",aktivitas
+"Ceritakan tentang Pantai Melur",info_destinasi
+"Pantai Melur di mana lokasinya",lokasi
+"Berapa tiket masuk Pantai Melur",tiket_jam_buka
+"Aktivitas seru di Pantai Melur apa aja",aktivitas
+"Info dong tentang Pulau Abang",info_destinasi
+"Cara ke Pulau Abang gimana",transportasi
+"Pulau Abang cocok buat snorkeling gak",aktivitas
+"Pulau mana yang bagus buat lihat ikan nemo",rekomendasi_destinasi
+"Ceritakan Pulau Benan",info_destinasi
+"Bagaimana akses ke Pulau Benan",transportasi
+"Penginapan di Pulau Benan ada apa saja",penginapan
+"Info tentang White Sands Island",info_destinasi
+"Bisa snorkeling di White Sands Island",aktivitas
+"Pulau eksklusif buat honeymoon di mana",rekomendasi_destinasi
+"Jelaskan tentang Treasure Bay Bintan",info_destinasi
+"Berapa harga tiket Treasure Bay",tiket_jam_buka
+"Ada waterpark di Bintan gak",rekomendasi_destinasi
+"Treasure Bay Bintn dimana",lokasi
+"Pulau Benann recommended gak",rekomendasi_destinasi

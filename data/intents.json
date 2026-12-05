@@ -1,0 +1,403 @@
+{
+  "intents": [
+    {
+      "tag": "sapaan",
+      "patterns": [
+        "halo",
+        "hai",
+        "hallo",
+        "hei",
+        "selamat pagi",
+        "selamat siang",
+        "selamat sore",
+        "selamat malam",
+        "assalamualaikum",
+        "permisi",
+        "apa kabar",
+        "halo bot",
+        "hai admin",
+        "halo kakak",
+        "hai chatbot"
+      ],
+      "responses": [
+        "Halo! 🌊 Saya Asisten Wisata Bahari Kepulauan Riau. Mau tanya destinasi, transportasi, tiket, kuliner, atau penginapan?",
+        "Hai! Selamat datang di layanan informasi wisata bahari Kepri. Ada yang bisa saya bantu?",
+        "Salam! Saya siap membantu informasi 6 destinasi wisata bahari di Kepulauan Riau. Silakan bertanya."
+      ]
+    },
+    {
+      "tag": "daftar_destinasi",
+      "patterns": [
+        "wisata apa saja di kepri",
+        "wisata apa saja",
+        "destinasi wisata kepri",
+        "daftar tempat wisata",
+        "daftar destinasi",
+        "tempat wisata di kepulauan riau",
+        "tempat wisata kepri",
+        "wisata di kepulauan riau",
+        "ada wisata apa saja",
+        "sebutkan destinasi",
+        "sebutkan destinasi wisata bahari",
+        "sebutkan tempat wisata",
+        "list tempat wisata",
+        "tempat liburan di kepri",
+        "objek wisata kepri",
+        "wisata bahari apa saja",
+        "tempat wisata apa yang bisa dikunjungi",
+        "info destinasi wisata",
+        "destinasi kepri",
+        "wisata di bintan apa saja",
+        "tempat wisata di batam",
+        "wisata di tanjungpinang"
+      ],
+      "responses": [
+        "Kepulauan Riau punya banyak destinasi bahari. Berikut daftar yang saya kuasai:",
+        "Ada 6 destinasi utama yang bisa saya jelaskan. Silakan pilih salah satu:"
+      ]
+    },
+    {
+      "tag": "rekomendasi_destinasi",
+      "patterns": [
+        "rekomendasi destinasi",
+        "rekomendasi wisata",
+        "rekomendasi tempat wisata",
+        "enaknya ke mana",
+        "enaknya kemana",
+        "sebaiknya ke mana",
+        "saran tempat wisata",
+        "kasih saran wisata",
+        "mending liburan",
+        "mau liburan",
+        "ingin liburan",
+        "pengen liburan",
+        "mau santai",
+        "liburan keluarga",
+        "suka snorkeling",
+        "pencinta sejarah",
+        "suka foto",
+        "ingin lihat mangrove",
+        "wisata yang cocok",
+        "cocok untuk",
+        "bingung mau ke mana",
+        "destinasi yang bagus untuk",
+        "tempat yang pas untuk",
+        "saya suka"
+      ],
+      "responses": [
+        "Saya bantu carikan destinasi yang paling cocok dengan minatmu. 🧭",
+        "Boleh, ini rekomendasi yang sesuai dengan preferensimu:"
+      ]
+    },
+    {
+      "tag": "info_destinasi",
+      "patterns": [
+        "ceritakan tentang",
+        "cerita singkat",
+        "info dong",
+        "minta info",
+        "informasi mengenai",
+        "informasi tentang",
+        "info destinasi",
+        "info wisata",
+        "jelaskan tentang",
+        "jelaskan destinasi",
+        "jelaskan wisata",
+        "profil destinasi",
+        "deskripsi destinasi",
+        "mengenai destinasi",
+        "tentang destinasi",
+        "gambaran umum",
+        "destinasi seperti apa",
+        "kasih tahu tentang",
+        "beri penjelasan",
+        "ceritakan destinasi"
+      ],
+      "responses": [
+        "Tentu, ini informasi singkat tentang destinasi tersebut:",
+        "Baik, saya jelaskan gambaran umumnya:"
+      ]
+    },
+    {
+      "tag": "lokasi",
+      "patterns": [
+        "lokasi",
+        "lokasinya",
+        "letak",
+        "letaknya",
+        "posisi",
+        "posisinya",
+        "alamat",
+        "alamatnya",
+        "terletak",
+        "berada",
+        "di mana letak",
+        "lokasi destinasi",
+        "letak destinasi",
+        "posisi destinasi",
+        "di daerah mana",
+        "lokasi tepatnya",
+        "dimana lokasi",
+        "terletak di mana",
+        "berada di mana",
+        "lokasi wisata"
+      ],
+      "responses": [
+        "Ini informasi lokasi destinasi tersebut:",
+        "Destinasi itu berada di:"
+      ]
+    },
+    {
+      "tag": "transportasi",
+      "patterns": [
+        "cara ke",
+        "cara menuju",
+        "cara pergi",
+        "cara sampai",
+        "cara nyampe",
+        "transportasi",
+        "transportasi menuju",
+        "akses transportasi",
+        "akses jalan darat",
+        "naik apa",
+        "kendaraan",
+        "rute",
+        "jalur",
+        "penyeberangan",
+        "ferry",
+        "kapal",
+        "perjalanan ke",
+        "bagaimana menuju",
+        "gimana menuju",
+        "sampai ke sana",
+        "cara mencapai"
+      ],
+      "responses": [
+        "Ini pilihan transportasi menuju destinasi tersebut:",
+        "Begini cara menuju lokasinya:"
+      ]
+    },
+    {
+      "tag": "tiket_jam_buka",
+      "patterns": [
+        "harga tiket",
+        "tiket masuk",
+        "tiket masuknya",
+        "tiket",
+        "tiketnya",
+        "jam buka",
+        "jam operasional",
+        "jam kunjung",
+        "jam buka tutup",
+        "biaya masuk",
+        "tarif",
+        "berapa tiket",
+        "harga masuk",
+        "waktu operasional",
+        "buka jam berapa",
+        "tutup jam berapa",
+        "jam berapa buka",
+        "htg tiket",
+        "harga tiket masuk"
+      ],
+      "responses": [
+        "Ini informasi tiket dan jam buka destinasi tersebut:",
+        "Berikut rincian biaya masuk dan jam operasionalnya:"
+      ]
+    },
+    {
+      "tag": "aktivitas",
+      "patterns": [
+        "aktivitas",
+        "aktivitasnya",
+        "aktivitas apa",
+        "aktivitas wisata",
+        "kegiatan",
+        "kegiatan apa",
+        "kegiatan seru",
+        "kegiatan wisata",
+        "bisa ngapain",
+        "ngapain aja",
+        "bisa dilakukan",
+        "yang bisa dilakukan",
+        "bisa buat apa",
+        "seru apa",
+        "bisa main apa",
+        "ada kegiatan apa",
+        "hal yang bisa dilakukan",
+        "aktivitas seru",
+        "kegiatan di sana"
+      ],
+      "responses": [
+        "Ini aktivitas yang bisa dilakukan di destinasi tersebut:",
+        "Ada beberapa kegiatan seru yang bisa kamu coba:"
+      ]
+    },
+    {
+      "tag": "waktu_terbaik",
+      "patterns": [
+        "waktu terbaik",
+        "waktu bagus",
+        "waktu paling pas",
+        "waktu ideal",
+        "waktu kunjungan",
+        "waktu yang tepat",
+        "kapan waktu",
+        "kapan waktu bagus",
+        "kapan sebaiknya",
+        "kapan berkunjung",
+        "kapan enaknya",
+        "musim terbaik",
+        "musim bagus",
+        "musim kunjungan",
+        "bulan apa",
+        "bulan bagus",
+        "bulan terbaik",
+        "jam berapa enaknya",
+        "kapan paling ramai",
+        "kapan sepi"
+      ],
+      "responses": [
+        "Ini waktu terbaik untuk berkunjung ke destinasi tersebut:",
+        "Supaya pengalaman lebih nyaman, sebaiknya datang pada waktu berikut:"
+      ]
+    },
+    {
+      "tag": "kuliner",
+      "patterns": [
+        "makanan khas",
+        "makanan",
+        "makanan lokal",
+        "makanan tradisional",
+        "kuliner",
+        "kuliner khas",
+        "masakan khas",
+        "makan apa",
+        "rekomendasi makanan",
+        "rekomendasi kuliner",
+        "tempat makan",
+        "warung makan",
+        "restoran",
+        "seafood",
+        "camilan",
+        "sajian khas",
+        "lauk khas",
+        "jajanan khas"
+      ],
+      "responses": [
+        "Ini rekomendasi kuliner di sekitar destinasi tersebut:",
+        "Kalau lapar setelah berwisata, ini pilihan makanannya:"
+      ]
+    },
+    {
+      "tag": "penginapan",
+      "patterns": [
+        "penginapan",
+        "penginapan dekat",
+        "penginapan murah",
+        "tempat menginap",
+        "menginap",
+        "akomodasi",
+        "hotel",
+        "hotel murah",
+        "rekomendasi hotel",
+        "rekomendasi penginapan",
+        "resort",
+        "homestay",
+        "villa",
+        "losmen",
+        "guest house",
+        "inap",
+        "kamarnya",
+        "penginapan terdekat",
+        "hotel terdekat",
+        "tempat tidur",
+        "penginapan sekitar"
+      ],
+      "responses": [
+        "Ini pilihan penginapan di sekitar destinasi tersebut:",
+        "Kalau ingin menginap, berikut alternatif akomodasinya:"
+      ]
+    },
+    {
+      "tag": "edukasi_mangrove",
+      "patterns": [
+        "mangrove",
+        "bakau",
+        "kenapa mangrove",
+        "mengapa mangrove",
+        "manfaat mangrove",
+        "manfaat bakau",
+        "fungsi mangrove",
+        "fungsi bakau",
+        "pentingnya mangrove",
+        "ekosistem mangrove",
+        "hutan mangrove",
+        "konservasi mangrove",
+        "mangrove penting",
+        "mangrove itu apa",
+        "edukasi mangrove",
+        "penanaman mangrove",
+        "peran mangrove"
+      ],
+      "responses": [
+        "Mangrove adalah ekosistem pesisir yang sangat penting. 🌱 Akarnya yang rapat menahan abrasi dan gelombang, menjadi tempat pemijahan ikan, kepiting, dan udang, serta menyerap karbon dalam jumlah besar. Mangrove juga menjadi rumah bagi burung dan biota laut, sekaligus menopang ekonomi warga pesisir. Karena itu, wisata mangrove seperti di Bintan perlu dilakukan tanpa merusak akar dan tanpa membuang sampah.",
+        "Hutan mangrove berfungsi sebagai pelindung pantai dari abrasi, penyerap karbon, dan tempat berkembang biaknya biota laut. Akar mangrove menahan sedimen sehingga air lebih jernih dan terumbu karang di sekitarnya ikut terjaga. Saat berkunjung ke Bintan Mangrove, ikuti jalur perahu, jangan memetik daun, dan dukung program konservasi setempat."
+      ]
+    },
+    {
+      "tag": "terima_kasih_pamit",
+      "patterns": [
+        "terima kasih",
+        "terimakasih",
+        "makasih",
+        "terima kasih banyak",
+        "sampai jumpa",
+        "sampai ketemu",
+        "selamat tinggal",
+        "pamit",
+        "pamit dulu",
+        "bye",
+        "dadah",
+        "see you",
+        "cukup",
+        "sudah cukup",
+        "oke terima kasih",
+        "salam"
+      ],
+      "responses": [
+        "Sama-sama! 🌊 Semoga informasinya membantu. Selamat menjelajah wisata bahari Kepulauan Riau!",
+        "Terima kasih kembali. Kalau butuh informasi destinasi lain, saya siap membantu. Sampai jumpa!",
+        "Senang bisa membantu! Hati-hati di perjalanan dan jangan lupa jaga kebersihan pantai. 👋"
+      ]
+    },
+    {
+      "tag": "fallback",
+      "patterns": [
+        "siapa presiden indonesia",
+        "siapa presiden amerika",
+        "prakiraan cuaca besok",
+        "cuaca hari ini bagaimana",
+        "bagaimana cara memasak rendang",
+        "cara membuat nasi goreng",
+        "harga hp terbaru",
+        "rekomendasi film horor",
+        "film komedi terbaik",
+        "cara daftar cpns",
+        "cara mendaftar kuliah",
+        "jelaskan teori relativitas",
+        "apa itu machine learning",
+        "berapa jumlah penduduk indonesia",
+        "jadwal bola malam ini",
+        "berita hari ini",
+        "tips belajar matematika",
+        "cara membuat kue"
+      ],
+      "responses": [
+        "Maaf, pertanyaan itu di luar cakupan saya. 🙏 Saya khusus membantu informasi wisata bahari Kepulauan Riau, seperti Pulau Penyengat, Pantai Trikora, Lagoi Bay, Bintan Mangrove, Jembatan Barelang, dan Pulau Ranoh.",
+        "Sepertinya pertanyaan tersebut belum bisa saya jawab karena di luar topik wisata bahari Kepri. Coba tanyakan lokasi, transportasi, tiket, aktivitas, kuliner, atau penginapan dari 6 destinasi yang saya kenal, ya.",
+        "Maaf, saya belum memahami maksudnya atau topiknya di luar wisata bahari Kepulauan Riau. Contoh pertanyaan yang bisa saya jawab: \"Bagaimana cara ke Pulau Penyengat?\" atau \"Jam buka Pantai Trikora?\""
+      ]
+    }
+  ]
+}
