@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="Chatbot Wisata Bahari Kepulauan Riau">
+  <rect width="1200" height="630" fill="#f7f1e6"/>
+  <g opacity="0.5" fill="none" stroke="#d5a13a" stroke-width="2">
+    <path d="M0 38 30 0l30 38M60 38 90 0l30 38M120 38 150 0l30 38M180 38 210 0l30 38M240 38 270 0l30 38M300 38 330 0l30 38M360 38 390 0l30 38M420 38 450 0l30 38M480 38 510 0l30 38M540 38 570 0l30 38M600 38 630 0l30 38M660 38 690 0l30 38M720 38 750 0l30 38M780 38 810 0l30 38M840 38 870 0l30 38M900 38 930 0l30 38M960 38 990 0l30 38M1020 38 1050 0l30 38M1080 38 1110 0l30 38M1140 38 1170 0l30 38"/>
+  </g>
+
+  <g>
+    <text x="72" y="150" font-family="ui-monospace, Consolas, monospace" font-size="20" letter-spacing="4" fill="#0b4f56">KELOMPOK 8 · FTTK UMRAH</text>
+    <text x="72" y="238" font-family="Georgia, serif" font-size="72" font-weight="700" fill="#073b42">Chatbot Wisata</text>
+    <text x="72" y="318" font-family="Georgia, serif" font-size="72" font-weight="700" fill="#073b42">Bahari Kepri</text>
+    <text x="72" y="384" font-family="Georgia, serif" font-size="28" font-style="italic" fill="#52696b">Rule-based NLP · Keyword · Fuzzy · TF-IDF</text>
+    <text x="72" y="466" font-family="Arial, Helvetica, sans-serif" font-size="23" fill="#102a2e">Tanya soal laut Kepri, jawabannya dari data.</text>
+    <text x="72" y="508" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#52696b">14 intent · 11 destinasi · 103 kalimat uji</text>
+  </g>
+
+  <g>
+    <rect x="800" y="92" width="328" height="446" fill="#073b42"/>
+    <circle cx="1058" cy="176" r="52" fill="#d5a13a"/>
+    <circle cx="1058" cy="176" r="72" fill="none" stroke="#d5a13a" stroke-width="2" opacity="0.55"/>
+    <path d="M800 374c44-32 88-32 132 0s88 32 132 0 44-16 64-8v172H800V374Z" fill="#0b4f56"/>
+    <path d="M800 420c44-24 88-24 132 0s88 24 132 0 44-12 64-6v124H800V420Z" fill="#147d7a"/>
+    <path d="M836 430c18-52 44-52 62 0h-62Z" fill="#a8d8d2"/>
+    <path d="M896 430c28-82 66-82 94 0h-94Z" fill="#f7f1e6"/>
+    <path d="M990 430c14-34 32-34 46 0h-46Z" fill="#a8d8d2" opacity="0.75"/>
+    <path d="M816 472c26 0 26-8 52-8s26 8 52 8 26-8 52-8 26 8 52 8 26-8 52-8 26 8 52 8" fill="none" stroke="#d5a13a" stroke-width="3" opacity="0.75"/>
+    <path d="M800 512c26 0 26-7 52-7s26 7 52 7 26-7 52-7 26 7 52 7 26-7 52-7 26 7 52 7" fill="none" stroke="#f7f1e6" stroke-width="2" opacity="0.4"/>
+  </g>
+
+  <g opacity="0.55" fill="none" stroke="#d5a13a" stroke-width="2" transform="translate(0 592)">
+    <path d="M0 38 30 0l30 38M60 38 90 0l30 38M120 38 150 0l30 38M180 38 210 0l30 38M240 38 270 0l30 38M300 38 330 0l30 38M360 38 390 0l30 38M420 38 450 0l30 38M480 38 510 0l30 38M540 38 570 0l30 38M600 38 630 0l30 38M660 38 690 0l30 38M720 38 750 0l30 38M780 38 810 0l30 38M840 38 870 0l30 38M900 38 930 0l30 38M960 38 990 0l30 38M1020 38 1050 0l30 38M1080 38 1110 0l30 38M1140 38 1170 0l30 38"/>
+  </g>
+</svg>

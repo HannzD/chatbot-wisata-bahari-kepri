@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Wisata Bahari Kepri">
+  <rect width="64" height="64" rx="10" fill="#073b42"/>
+  <circle cx="46" cy="17" r="7" fill="#d5a13a"/>
+  <path d="M7 42c6-12 13-12 19 0H7Z" fill="#a8d8d2"/>
+  <path d="M22 42c7-17 16-17 23 0H22Z" fill="#147d7a"/>
+  <path d="M43 42c4-8 9-8 13 0H43Z" fill="#f7f1e6"/>
+  <path d="M7 49c4 0 4-3 8-3s4 3 8 3 4-3 8-3 4 3 8 3 4-3 8-3 4 3 8 3" stroke="#d5a13a" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+  <path d="M7 56c4 0 4-3 8-3s4 3 8 3 4-3 8-3 4 3 8 3 4-3 8-3 4 3 8 3" stroke="#f7f1e6" stroke-width="1.6" fill="none" stroke-linecap="round" opacity="0.55"/>
+</svg>

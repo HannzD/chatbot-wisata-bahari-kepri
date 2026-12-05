@@ -1,0 +1,205 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    color-scheme: light;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    @apply bg-sand text-ink font-sans antialiased;
+    background-image: radial-gradient(rgba(217, 201, 174, 0.42) 0.65px, transparent 0.65px);
+    background-size: 19px 19px;
+  }
+
+  ::selection {
+    background: theme('colors.gold');
+    color: theme('colors.ink');
+  }
+
+  :focus-visible {
+    outline: 3px solid theme('colors.shallow');
+    outline-offset: 3px;
+  }
+
+  h1,
+  h2,
+  h3 {
+    @apply font-display;
+    text-wrap: balance;
+  }
+
+  section[id],
+  #proses {
+    scroll-margin-top: 7rem;
+  }
+}
+
+@layer components {
+  .container-page {
+    @apply mx-auto w-full max-w-page px-5 sm:px-8;
+  }
+
+  .section-pad {
+    @apply py-16 md:py-24;
+  }
+
+  .eyebrow {
+    @apply font-mono text-[11px] font-semibold uppercase tracking-[0.22em] text-deep-2;
+  }
+
+  .btn {
+    @apply inline-flex min-h-[44px] items-center justify-center gap-2 rounded-[3px] px-4 py-2.5 text-sm font-semibold transition-colors duration-200 disabled:cursor-not-allowed disabled:opacity-50;
+  }
+
+  .btn-primary {
+    @apply bg-deep text-cream hover:bg-deep-2;
+  }
+
+  .btn-secondary {
+    @apply border border-deep/25 bg-cream text-deep hover:border-deep hover:bg-sand;
+  }
+
+  .btn-ghost {
+    @apply border border-transparent text-deep hover:border-line hover:bg-cream;
+  }
+
+  .btn-icon {
+    @apply inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-[3px] border border-line bg-cream text-deep transition-colors hover:border-deep hover:bg-sand disabled:cursor-not-allowed disabled:opacity-50;
+  }
+
+  .chip {
+    @apply inline-flex min-h-[36px] items-center gap-1.5 rounded-full border px-3 py-1.5 text-xs font-semibold transition-colors;
+  }
+
+  .chat-card {
+    @apply overflow-hidden rounded-[22px] border border-line bg-cream shadow-chat;
+  }
+
+  .chat-scroll {
+    scrollbar-width: thin;
+    scrollbar-color: theme('colors.sand-deep') transparent;
+  }
+
+  .chat-scroll::-webkit-scrollbar {
+    width: 8px;
+  }
+
+  .chat-scroll::-webkit-scrollbar-thumb {
+    background: theme('colors.sand-deep');
+    border-radius: 999px;
+  }
+
+  .prose-chat {
+    @apply text-[0.94rem] leading-7 text-ink;
+  }
+
+  .prose-chat > * + * {
+    @apply mt-3;
+  }
+
+  .prose-chat strong {
+    @apply font-bold text-deep;
+  }
+
+  .prose-chat em {
+    @apply italic;
+  }
+
+  .prose-chat ul,
+  .prose-chat ol {
+    @apply ml-5 space-y-1;
+  }
+
+  .prose-chat ul {
+    @apply list-disc;
+  }
+
+  .prose-chat ol {
+    @apply list-decimal;
+  }
+
+  .prose-chat a {
+    @apply font-semibold text-deep underline decoration-gold decoration-2 underline-offset-2 hover:text-maroon;
+  }
+
+  .prose-chat code {
+    @apply rounded bg-sand px-1 py-0.5 font-mono text-[0.85em];
+  }
+
+  .prose-chat h1,
+  .prose-chat h2,
+  .prose-chat h3 {
+    @apply font-display text-lg text-deep;
+  }
+
+  .paper-panel {
+    @apply border border-line bg-cream;
+  }
+
+  .rule-gold {
+    @apply h-[2px] w-12 bg-gold;
+  }
+
+  .nlp-chip {
+    @apply inline-flex items-center rounded-[2px] border border-line bg-sand px-1.5 py-0.5 font-mono text-[11px] leading-5 text-deep-2;
+  }
+
+  .table-editorial {
+    @apply w-full border-collapse text-left text-sm;
+  }
+
+  .table-editorial thead th {
+    @apply sticky top-0 z-10 border-b border-deep/20 bg-sand px-3 py-2.5 font-mono text-[10px] font-semibold uppercase tracking-[0.12em] text-deep;
+  }
+
+  .table-editorial tbody td {
+    @apply border-b border-line/80 px-3 py-2.5 align-top;
+  }
+
+  .table-editorial tbody tr:hover {
+    @apply bg-sand/60;
+  }
+
+  .link-underline {
+    @apply font-semibold text-deep underline decoration-gold decoration-2 underline-offset-4 hover:text-maroon;
+  }
+}
+
+@layer utilities {
+  .text-shadow-none {
+    text-shadow: none;
+  }
+
+  .writing-vertical {
+    writing-mode: vertical-rl;
+    text-orientation: mixed;
+  }
+
+  .bg-weave {
+    background-image:
+      linear-gradient(90deg, rgba(217, 201, 174, 0.35) 1px, transparent 1px),
+      linear-gradient(rgba(217, 201, 174, 0.35) 1px, transparent 1px);
+    background-size: 22px 22px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
