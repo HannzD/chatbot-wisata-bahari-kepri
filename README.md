@@ -10,6 +10,8 @@ tiga tahap pencocokan: **keyword/pattern matching**, **fuzzy string matching
 > **Judul proyek:** Chatbot Informasi Wisata Bahari Kepulauan Riau Berbasis
 > Rule-Based NLP dan Intent Recognition
 
+**Demo produksi:** <https://chatbot-wisata-bahari-kepri.vercel.app>
+
 Proyek ini punya dua antarmuka:
 
 - **Aplikasi web React** (`src/`) untuk penggunaan publik dan deploy Vercel.
@@ -297,17 +299,27 @@ python -m pytest
 
 ## Deploy ke Vercel
 
+**Produksi:** <https://chatbot-wisata-bahari-kepri.vercel.app>
+
+Proyek sudah terhubung ke repo GitHub `HannzD/chatbot-wisata-bahari-kepri`,
+jadi setiap `git push` ke branch `master` otomatis memicu deployment baru.
+
 1. Impor repositori ini di Vercel.
 2. Framework terdeteksi sebagai **Vite**; biarkan `npm run build` dan `dist`.
 3. Vercel Function `api/index.py` memakai Python **3.12** (lihat `.python-version`)
    dan hanya memasang `requirements.txt`.
 4. `vercel.json` menyertakan `data/**` ke bundle function dan mengarahkan
    `/api/*` ke `api/index.py`.
+5. Aktifkan **Large Functions** dengan environment variable
+   `VERCEL_SUPPORT_LARGE_FUNCTIONS=1` (Production dan Preview). Bundle
+   `scikit-learn + scipy + numpy` melebihi batas standar 225 MB, sehingga
+   Vercel perlu memakai jalur Large Functions (beta).
 
 Jika CLI dipakai:
 
 ```bash
 npm i -g vercel
+vercel link --project chatbot-wisata-bahari-kepri
 vercel            # preview
 vercel --prod     # produksi
 ```
@@ -315,9 +327,11 @@ vercel --prod     # produksi
 Pastikan seluruh `data/*.json` dan `hasil_evaluasi/` yang dirujuk frontend sudah
 ter-commit, karena build Vercel tidak menjalankan Python untuk mengekspor data.
 
-Catatan kompatibilitas: mesin pengembangan saat ini memakai Python 3.11.9,
-sedangkan Vercel memakai 3.12. Jalankan `python -m pytest` dan uji API setelah
-deploy untuk memastikan hasil tetap sama.
+Catatan kompatibilitas: mesin pengembangan memakai Python 3.11.9, sedangkan
+Vercel memakai 3.12. Setelah deploy, paritas API sudah diuji pada seluruh 103
+kalimat data uji: **103/103 prediksi intent sama** dengan hasil evaluasi lokal.
+Endpoint produksi yang bisa dicek: `/api/health`, `/api/meta`, dan
+`POST /api/chat`.
 
 ---
 

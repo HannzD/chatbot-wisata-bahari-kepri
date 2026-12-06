@@ -7,8 +7,7 @@
     "api/index.py": {
       "includeFiles": "data/**",
       "excludeFiles": "{src/**,public/**,node_modules/**,dist/**,tests/**,backup/**,scripts/**,hasil_evaluasi/**,*.md,index.html,package.json,package-lock.json,postcss.config.js,tailwind.config.js,vite.config.js,requirements-dev.txt,.python-version}",
-      "maxDuration": 30,
-      "memory": 1024
+      "maxDuration": 30
     }
   },
   "rewrites": [
