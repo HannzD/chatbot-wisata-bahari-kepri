@@ -183,8 +183,7 @@ Perintah tersebut menjalankan chatbot pada seluruh 103 kalimat di
 Kontribusi fuzzy terhadap keyword adalah **+4,85 poin persentase**, sedangkan
 TF-IDF menambah **+1,94 poin persentase** pada data uji ini. Pipeline penuh
 menyisakan **8 kesalahan** dari 103 kalimat. Analisis lengkap, tabel per intent,
-dan contoh kesalahan ada di `LAPORAN_BAB4_7_HASIL_SIMULASI.md` serta
-`hasil_evaluasi/metrics.txt`.
+dan contoh kesalahan ada di `hasil_evaluasi/metrics.txt`.
 
 ### Artefak evaluasi
 
